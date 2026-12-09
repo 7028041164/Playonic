@@ -3,6 +3,54 @@
       background: linear-gradient(135deg, #1e3c72, #1e3c72);
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
+ 
+/* Fix: Keep Playonic widget below the top ad */
+.poki-widget {
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  transform: none !important;
+  z-index: 1;
+
+  margin-top: 19px !important;
+  margin-left: 29px !important;
+}
+
+/* Laptop and desktop mode */
+@media (min-width: 768px) {
+  .poki-widget {
+    margin-top: 0 !important;
+    transform: translateX(30px) translateY(24px) scale(1.1) !important;
+  }
+}
+
+ 
+/* Playonic widget — laptop alignment only */
+@media screen and (min-width: 1100px) {
+  .poki-widget {
+    position: fixed !important;
+    top: 200px !important;
+    left: 37px !important;
+    right: auto !important;
+    bottom: auto !important;
+
+    margin: 0 !important;
+    transform: scale(1.1) !important;
+    z-index: 1000;
+  }
+}
+
+
+/* Mobile landscape widget adjustment */
+@media screen and (max-width: 900px) and (orientation: landscape) {
+  .poki-widget {
+   margin-top: 19px !important;
+    margin-left: 15px !important;
+    transform: translate(6px, 3px) scale(1.1) !important;
+  }
+}
+
 
 /* ✅ GRID WITHOUT AUTO-FILL (NO BLANK SPACE FIX) */
 .container {
@@ -431,4 +479,120 @@ h3 { color: #fff; }
 }
 #voiceBtn{
   font-size: 30px;
+}
+
+
+
+
+
+/* Playonic Advertisement */
+.playonic-ad-container {
+  width: calc(100% - 24px);
+  max-width: 1000px;
+  margin: 24px auto;
+  box-sizing: border-box;
+  clear: both;
+}
+
+.playonic-ad-label {
+  text-align: center;
+  color: #b8c8df;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 7px;
+}
+
+.playonic-ad-placeholder {
+  width: 100%;
+  min-height: 110px;
+  box-sizing: border-box;
+  padding: 18px;
+  border: 2px dashed #69a9ff;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #102c62, #174a8c);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  overflow: hidden;
+}
+
+.playonic-ad-content {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.playonic-ad-icon {
+  font-size: 34px;
+  flex-shrink: 0;
+}
+
+.playonic-ad-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.playonic-ad-text h3 {
+  font-size: 18px;
+  margin: 0 0 5px;
+  color: #fff;
+}
+
+.playonic-ad-text p {
+  font-size: 12px;
+  margin: 0;
+  color: #d5e5ff;
+}
+
+.playonic-ad-badge {
+  font-size: 10px;
+  font-weight: bold;
+  background: #ffdc4a;
+  color: #182747;
+  padding: 7px 9px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.playonic-ad-placeholder > small {
+  color: #b8c8df;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .playonic-ad-container {
+    width: calc(100% - 24px);
+    margin: 18px auto;
+  }
+
+  .playonic-ad-placeholder {
+    min-height: 100px;
+    padding: 13px;
+    border-radius: 11px;
+  }
+
+  .playonic-ad-content {
+    gap: 10px;
+  }
+
+  .playonic-ad-icon {
+    font-size: 27px;
+  }
+
+  .playonic-ad-text h3 {
+    font-size: 15px;
+  }
+
+  .playonic-ad-text p {
+    font-size: 11px;
+  }
+
+  .playonic-ad-badge {
+    font-size: 9px;
+    padding: 6px;
+  }
 }

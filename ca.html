@@ -20,617 +20,126 @@
   
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />  
  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
-  <style>  
-    body {  
-      margin: 0;  
-      background: linear-gradient(135deg, #1e3c72, #1e3c72);  
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;  
-    }  
-  
-    .container {  
-      display: grid;  
-      grid-template-columns: repeat(auto-fill, minmax(100px, 100px));  
-      justify-content:center;  
-      gap: 17px;  
-      padding-top: 20px;  
-      
- 
-    }  
 
-/* ✅ MOBILE – 3 CARDS */
+  <style>  
+  
+
+
+
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #1e3c72, #1e3c72);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ========== GAME GRID ========== */
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(100px, 100px));
+  justify-content: center;
+  gap: 17px;
+  padding-top: 20px;
+}
+
+/* Mobile: 3 cards */
+
 @media (max-width: 767px) {
   .container {
     grid-template-columns: repeat(3, 101px);
   }
 }
- 
-    /* 📱 Mobile – Move Floating Widget complete control */
-@media (max-width: 767px) {
-  .poki-widget {
-    transform: 
-      translateX(-2px)   /* ➡️ Right move (mobile) */
-      translateY(0.1px)  /* ⬇️ Down move (mobile) */
-      scale(1);       /*   🔹 Mobile par normal size */
-  }
-}
 
+/* Desktop: 7 cards */
 
- 
-
-    
- /*___________________________*/
-    /* ✅ FORCE FIX FOR ALL DEVICES desktop mod control*/
-
-/* 💻 Desktop = 7 cards */
 @media (min-width: 768px) {
   .container {
     grid-template-columns: repeat(7, 110px);
     grid-auto-flow: row;
     margin-top: -129px;
     display: grid;
-    
     gap: 17px;
-    display: grid;
-   
   }
-   
-}
-      .game-card img {  
-      width: 100%;  
-      height: 100%;  
-      object-fit: cover;  
-      border-radius: 16px;  
-    
-      
-    }  
-     .game-card:first-child {
+
+  .game-card:first-child {
     grid-column-start: 4;
   }
-  }
+}
 
-/* 💻 Desktop – Move + Resize Complete Floating Widget control */
-@media (min-width: 768px) {
+ @media screen and (min-width: 1100px) {
+  .desktop-banner-box {
+    background: white !important;
+    margin-left: 480px !important;
+    width: 227px !important;
+    max-width: 227px !important;
+    box-sizing: border-box;
+  }
   .poki-widget {
-    transform:
-      translateX(29px)   /* ➡️ Right move */
-      translateY(3px)    /* ⬇️ Down move */
-      scale(1.1);         /* 🔍 Size increase (20% bigger) */
+    
+    left: 312px !important;
+    
   }
 }
-  
+/* Landscape */
 
-
-
- 
-   /*----------------------------*/
-   @media (max-width: 900px) and (orientation: landscape){
+@media (max-width: 900px) and (orientation: landscape) {
   .container {
     grid-template-columns: repeat(auto-fit, 110px);
     grid-auto-flow: row;
     margin-top: -129px;
-    height:auto;
+    height: auto;
     display: grid;
     gap: 17px;
-   
-  }
-      .game-card img {  
-      width: 100%;  
-      height: 100%;  
-      object-fit: cover;  
-      border-radius: 16px;  
-      display: block; 
-      
-    }  
-     .game-card:first-child {
-    grid-column-start: 4;
-  }
   }
 
-            /*Poki widget landscape mode control*/
-    
-      @media (max-width: 900px) and (orientation: landscape) {
-  .poki-widget {
-    transform:
-      translateX(-10px)   /* ➡️ Right move */
-      translateY(3px)    /* ⬇️ Down move */
-      scale(1.1);         /* 🔍 Size increase (20% bigger) */
+  .game-card:first-child {
+    grid-column-start: 4;
   }
 }
-     /*___________________________*/
-  
-   
-    
-    
-   /* ✅ NORMAL CARD SAFETY */
+
+/* ========== GAME CARDS ========== */
+
 .game-card {
   grid-column: span 1;
   grid-row: span 1;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
 }
-    .game-card {  
-      border-radius: 16px;  
-      overflow: hidden;  
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);  
-      transition: transform 0.2s ease;  
-     
-        
-    }  
-  
-    .game-card:hover {  
-      transform: scale(1.05);  
-    }  
-  
-    .game-card img {  
-      width: 100%;  
-      height: 100%;  
-      object-fit: cover;  
-      border-radius: 16px;  
-      display: block; 
-      
-    }  
-  
-    footer {  
-      text-align: center;  
-      padding: 20px;  
-      background: rgba(0, 0, 0, 0.7);  
-      color: #ccc;  
-      font-size: 0.9em;  
-      margin-top: 20px;  
-    }  
-  
-    .poki-widget {  
-      position: fixed;  
-      top: 22px;  
-      left: 15px;  
-      background: white;  
-      width: 100px;  
-      height: 99px;  
-      border-radius: 16px;  
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);  
-      display: flex;  
-      flex-direction: column;  
-      align-items: center;  
-      justify-content: space-between;  
-      z-index: 1000;  
-      margin-left: 15px;  
-      overflow: hidden;  
-    }  
-  
-    .logo-part img {  
-      width: 180px;  
-      height: auto;  
-      margin-bottom: 5px;  
-      margin-left: 10px;  
-    }  #000000
-  
-    .horizontal-line {  
-      width: 80%;  
-      height: 1px;  
-      background: #ccc;  
-      margin: 0 auto 4px auto;  
-    }  
-  
-    .icon-part {  
-      display: flex;  
-      justify-content: center;  
-      align-items: center;  
-      width: 100%;  
-      gap: 10px;  
-      margin-top: 0;  
-      margin-bottom: 8px;  
-    }  
-  
-    .icon-box {  
-      display: flex;  
-      justify-content: center;  
-      align-items: center;  
-      flex: 1;  
-    }  
-  
-    .icon-box i {  
-      font-size: 26px;  
-      color: #4facfe;  
-      cursor: pointer;  
-      transition: transform 0.3s;  
-    }  
-  
-    .icon-box i:hover {  
-      transform: scale(1.2);  
-    }  
-  
-    .vertical-line {  
-      width: 1px;  
-      height: 30px;  
-      background: #ccc;  
-    }  
-  
-    /* Search Overlay */  
-    .search-overlay {  
-      display: none;  
-      position: fixed;  
-      top: 0;  
-      left: 0;  
-      width: 100%;  
-      height: 100vh;  
-      background: linear-gradient(135deg, #1e3c72, #2a5298);  
-      z-index: 2000;  
-    }  
-  
-    .search-bar {  
-      display: flex;  
-      align-items: center;  
-      padding: 10px 15px;  
-      background: white;  
-      border-radius: 12px;  
-      margin: 20px;  
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);  
-    }  
-  
-    .back-btn {  
-      background: white;  
-      color: #00bfff;  
-      font-size: 20px;  
-      padding: 6px;  
-      border-radius: 50%;  
-      cursor: pointer;  
-      margin-right: 10px;  
-    }  
-  
-.search-logo {  
-  width: 28px;  
-  height: 28px;  
-  margin-right: 8px;  
-  object-fit: contain;  
-  display: flex;  
-  align-items: center;  
-}  
-    .vertical-line-bar {  
-      width: 1px;  
-      height: 20px;  
-      background: #ccc;  
-      margin: 0 10px;  
-    }  
-  
-    .search-input {  
-      flex-grow: 1;  
-      border: none;  
-      outline: none;  
-      font-size: 16px;  
-      color: #333;  
-    }  
-  
-    .search-icon {  
-      color: #4facfe;  
-      font-size: 20px;  
-      margin-left: 10px;  
-    }  
-/*  
- @media screen and (max-width: 767px) {  
-  .search-bar {  
-    flex-wrap: nowrap;  
-    padding: 10px 10px;  
-  }*/  
-  
-.search-logo {  
-  width: 28px;  
-  height: 28px;  
-  margin-right: 8px;  
-  object-fit: contain;  
-  display: flex;  
-  align-items: center;  
-}  
-  
-  .vertical-line-bar {  
-    display: block;  
-    margin: 0 8px;  
-    background: #ccc;  
-    width: 1px;  
-    height: 25px;  
-  }  
-  
-  .search-input {  
-    flex-grow: 1;  
-    min-width: 0;  
-  }  
-  
-  .search-icon {  
-    margin-left: 10px;  
-    font-size: 20px;  
-    color: #4facfe;  
-  }  
-    
-    
-    
-  /* Horizontal scroll containers for search overlay sections */  
-.scroll-container {  
-  display: flex;  
-  overflow-x: auto;  
-  gap: 12px;  
-  padding: 8px 4px 16px 4px;  
-  -webkit-overflow-scrolling: touch;  
-}  
-.scroll-container::-webkit-scrollbar { height: 8px; }  
-.scroll-container::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.25);  
-border-radius: 4px; }  
-  
-.scroll-container .game-card-inline { flex: 0 0 auto;   
-width: 110px;   
-text-align: center; }  
-  
-.scroll-container img { width: 110px;   
-height: 110px;   
-border-radius: 14px;   
-object-fit: cover; display: block;  
-   
-    
-}  
-h3 { color: #fff; }  
-    
-    
-  /* right side */    
-  .page-heading-box {    
-  margin-left: 150px; /* Widget ka width + spacing */    
-  margin-top: 3px;    
-  background: white;    
-  display: flex;    
-  padding: 10px 20px;    
-  border-radius: 16px;    
-  box-shadow: 0 4px 10px rgba(0,0,0,0.2);    
-  height: 80px;    
-  width: 180px;    
-  align-items: center;    
-  justify-content: center;    
-    
-      
-}    
-    
-.page-heading-box p {    
-  margin: 0;    
-  font-size: 18px;    
-  font-weight: bold;    
-  color: #333;    
-  text-align: center;    
-      
-}    
-    
-     
-    
-  /* suggestion card */  
-    
 
-  
-/* Default: hide on mobile */  
-/* Only for desktop screens */  
-@media screen and (min-width: 768px) {  
-  .desktop-banner-box {  
-    margin-left: 182px;  
-    margin-top: 20px;  
-    margin-right: 181px;  
-    display: flex;  
-    align-items: center;  
-    justify-content: space-between;  
-    background: white;  
-    padding: 27px 4px ;  
-    border-radius: 20px;  
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);  
-    width: calc(100% - 160px);  
-    max-width: 227px; 
-  }  
-  
-  
-  @media (max-width: 900px) and (orientation: landscape) {
-      .desktop-banner-box {
-    margin-left: 142px;  
-    margin-top: 20px;  
-    margin-right: 181px;  
-    display: flex;  
-    align-items: center;  
-    justify-content: space-between;  
-    background: white;  
-    padding: 27px 4px ;  
-    border-radius: 20px;  
-    box-shadow: 0 4px 12px rgba(0,0,0,0.2);  
-    width: calc(100% - 160px);  
-    max-width: 226px; 
-  }
-     }
-  
-  .game-banner-left img {  
-    width: 80px;  
-    height: 80px;  
-    border-radius: 14px;  
-    object-fit: cover;  
-    box-shadow: 0 2px 6px rgba(0,0,0,0.2);  
-    margin-left: 4px;  
-      
-  }  
-  
-  .game-banner-center {  
-    flex-grow: 1;  
-    margin-left: 15px;  
-  }  
-  
-  .game-banner-center h2 {  
-    font-size: 20px;  
-    color: #1e3c72;  
-    margin-left: 20px;  
-      
-  }  
-  
-  .game-banner-center p {  
-    margin: 4px 0 0;  
-    font-size: 14px;  
-    color: #777;  
-      
-  }  
-  
-  .game-banner-right i {  
-    font-size: 22px;  
-    margin-left: 15px;  
-    color: #4facfe;  
-    cursor: pointer;  
-    transition: transform 0.3s;  
-  }  
-  
-  .game-banner-right i:hover {  
-    transform: scale(1.2);  
-  }  
-  
-  /* Hide .page-heading-box */  
-  .page-heading-box {  
-    display: none;  
-  }  
-}  
-  
-/* Mobile: hide the banner */  
-@media screen and (max-width: 767px) {  
-  .desktop-banner-box {  
-    display: none;  
-  }  
-}  
-  
- @media screen and (max-width: 768px) {  
-  .desktop-banner-box {  
-    display: none !important;  
-  }  
-}  
-  
- /* mobile */  
-  
- .game-title-group {  
-  text-align: center;  
-}  
-  
-.game-title-group p {  
-  margin: 0;  
-  font-size: 18px;  
-  font-weight: bold;  
-  color: #333;  
-}  
-  
-  
-  
-/* white box */  
-@media screen and (max-width: 767px) {  
-  .page-heading-box {  
-    margin-left: 145px;         /* Thoda right shift kar diya */  
-    margin-top: 24px;  
-    background: white;  
-    padding: 10px 20px;  
-    border-radius: 16px;  
-    box-shadow: 0 4px 10px rgba(0,0,0,0.2);  
-    height: 78px;  
-    width: 180px;  
-    display: flex;  
-    flex-direction: column;  
-    align-items: center;       /* 👈 Center text horizontally */  
-    justify-content: center;   /* 👈 Center text vertically */  
-    text-align: center;        /* 👈 Center-align text */  
-  }  
-  
-  .page-heading-box p {  
-    margin: 0;  
-    font-size: 18px;  
-    font-weight: bold;  
-    color: #333;  
-  }  
-  
-  
-}  
-  
-  
-  
-  
- /* white description box */  
-  .description-section {  
-  background: white;  
-  border-radius: 16px;  
-  padding: 20px;  
-  width: 90%;  
-  max-width: 800px;  
-  margin: 40px auto;  
-  box-shadow: 0 2px 10px rgba(0,0,0,0.15);  
-  padding-top: 0px;  
-    
-}  
-  
-.desc-header {  
-  display: flex;  
-  align-items: center;  
-  gap: 15px;  
-  margin-bottom: 20px;  
-}  
-  
-.desc-icon {  
-  width: 80%;  
-  height: 80%;  
-  object-fit: cover;  
-  border-radius: 7px;  
- /*  box-shadow: 0 2px 6px rgba(0,0,0,0.2);*/  
-   
-}  
-  
-.desc-title-box {  
-  display: flex;  
-  flex-direction: column;  
-}  
-  
-.desc-title {  
-  font-size: 24px;  
-  font-weight: bold;  
-  margin: 0;  
-  color: #222;  
-}  
-  
-  
-  
-.desc-body p {  
-  color: #333;  
-  margin-bottom: 12px;  
-  line-height: 1.6;  
-}  
-  
-.desc-body ul {  
-  padding-left: 20px;  
-  color: #333;  
-  margin-top: 10px;  
-}  
-  
-.desc-body li {  
-  margin-bottom: 8px;  
-}  
-   
-  #category-breadcrumb {  
-  font-size: 16px;  
-  color: #000000;  
-}  
-  
-#category-breadcrumb i {  
-  margin: 0 2px;  
-  font-size: 15px;  
-  color: #00B5FF;  
-    
-}  
-  /* lp*/  
-   /* 🔥 ONLY MOBILE FIRST CARD HIGHLIGHT */
+.game-card:hover {
+  transform: scale(1.05);
+}
+
+.game-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+}
+
+/* Mobile first card highlight */
+
 @media (max-width: 767px) {
   .game-card.first-highlight {
-border-radius: 20px;
-/*  box-shadow: 0 0 15px rgba(0, 247, 255, 0.6);
-  animation: highlightPulse 2s infinite;*/
-  position: relative;
-  grid-column: span 2;
-  grid-row: span 2;
+    border-radius: 20px;
+    position: relative;
+    grid-column: span 2;
+    grid-row: span 2;
   }
 
   .game-card.first-highlight img {
     width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+    height: 100%;
+    object-fit: cover;
+    display: block;
   }
 }
-/* 💻 Desktop – Highlight Specific Cards */
+
+/* Desktop highlight */
+
 @media (min-width: 768px) {
   .game-card.desktop-highlight {
     grid-column: span 2;
@@ -640,17 +149,435 @@ border-radius: 20px;
     z-index: 1;
   }
 }
+
+/* ========== FLOATING PLAYONIC WIDGET ========== */
  
- 
- /* =========================
-   🔥 ONLY SEARCH RESULTS
-========================= */
+.poki-widget {
+  position: fixed;
+  top: 22px;
+  left: 15px;
+  background: white;
+  width: 100px;
+  height: 99px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  margin-left: 15px;
+  overflow: hidden;
+}
+
+/* Mobile widget position */
+
+@media (max-width: 767px) {
+  .poki-widget {
+    transform: translateX(-2px) translateY(1.1px) scale(1);
+  }
+}
+
+/* Desktop widget position */
+
+@media (min-width: 768px) {
+  .poki-widget {
+    transform: translateX(29px) translateY(3px) scale(1.1);
+  }
+}
+
+/* Landscape widget position */
+
+@media (max-width: 900px) and (orientation: landscape) {
+  .poki-widget {
+    transform: translateX(-10px) translateY(3px) scale(1.1);
+  }
+}
+
+.logo-part img {
+  width: 180px;
+  height: auto;
+  margin-bottom: 5px;
+  margin-left: 10px;
+}
+
+.horizontal-line {
+  width: 80%;
+  height: 1px;
+  background: #ccc;
+  margin: 0 auto 4px auto;
+}
+
+.icon-part {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  gap: 10px;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+.icon-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+}
+
+.icon-box i {
+  font-size: 26px;
+  color: #4facfe;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.icon-box i:hover {
+  transform: scale(1.2);
+}
+
+.vertical-line {
+  width: 1px;
+  height: 30px;
+  background: #ccc;
+}
+
+/* ========== MOBILE WHITE HEADING BOX ========== */
+
+.page-heading-box {
+  margin-left: 150px;
+  margin-top: 3px;
+  background: white;
+  display: flex;
+  padding: 10px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  height: 80px;
+  width: 180px;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-heading-box p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  text-align: center;
+}
+
+.game-title-group {
+  text-align: center;
+}
+
+.game-title-group p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Mobile heading position */
+
+@media screen and (max-width: 767px) {
+  .page-heading-box {
+    margin-left: 145px;
+    margin-top: 24px;
+    background: white;
+    padding: 10px 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    height: 78px;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .page-heading-box p {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+  }
+}
+
+/* ========== DESKTOP BANNER ========== */
+
+.desktop-banner-box {
+  display: none;
+}
+
+@media screen and (min-width: 768px) {
+  .desktop-banner-box {
+    margin-left: 182px;
+    margin-top: 20px;
+    margin-right: 181px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 27px 4px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: calc(100% - 160px);
+    max-width: 227px;
+  }
+
+  .page-heading-box {
+    display: none;
+  }
+
+  .game-banner-left img {
+    width: 80px;
+    height: 80px;
+    border-radius: 14px;
+    object-fit: cover;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    margin-left: 4px;
+  }
+
+  .game-banner-center {
+    flex-grow: 1;
+    margin-left: 15px;
+  }
+
+  .game-banner-center h2 {
+    font-size: 20px;
+    color: #1e3c72;
+    margin-left: 20px;
+  }
+
+  .game-banner-center p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #777;
+  }
+
+  .game-banner-right i {
+    font-size: 22px;
+    margin-left: 15px;
+    color: #4facfe;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+
+  .game-banner-right i:hover {
+    transform: scale(1.2);
+  }
+}
+
+/* Desktop landscape banner */
+
+@media (max-width: 900px) and (orientation: landscape) {
+  .desktop-banner-box {
+    margin-left: 142px;
+    margin-top: 20px;
+    margin-right: 181px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 27px 4px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: calc(100% - 160px);
+    max-width: 226px;
+  }
+}
+
+/* Hide desktop banner on mobile */
+
+@media screen and (max-width: 767px) {
+  .desktop-banner-box {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .desktop-banner-box {
+    display: none !important;
+  }
+}
+
+/* ========== SEARCH OVERLAY ========== */
+
+.search-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  z-index: 2000;
+  overflow-y: auto;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  background: white;
+  border-radius: 12px;
+  margin: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.back-btn {
+  background: white;
+  color: #00bfff;
+  font-size: 20px;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+.search-logo {
+  width: 28px;
+  height: 28px;
+  margin-right: 8px;
+  object-fit: contain;
+  display: flex;
+  align-items: center;
+}
+
+.vertical-line-bar {
+  display: block;
+  margin: 0 8px;
+  background: #ccc;
+  width: 1px;
+  height: 25px;
+}
+
+.search-input {
+  flex-grow: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #333;
+}
+
+.search-icon {
+  margin-left: 10px;
+  font-size: 20px;
+  color: #4facfe;
+}
+
+/* ========== SEARCH SCROLL SECTIONS ========== */
+
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 12px;
+  padding: 8px 4px 16px 4px;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.scroll-container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 4px;
+}
+
+.scroll-container .game-card-inline {
+  flex: 0 0 auto;
+  width: 110px;
+  text-align: center;
+}
+
+.scroll-container img {
+  width: 110px;
+  height: 110px;
+  border-radius: 14px;
+  object-fit: cover;
+  display: block;
+}
+
+h3 {
+  color: #fff;
+}
+
+/* ========== DESCRIPTION SECTION ========== */
+
+.description-section {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 90%;
+  max-width: 830px;
+  margin: 40px auto;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  padding-top: 0;
+}
+
+.desc-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.desc-icon {
+  width: 80%;
+  height: 80%;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.desc-title-box {
+  display: flex;
+  flex-direction: column;
+}
+
+.desc-title {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 0;
+  color: #222;
+}
+
+.desc-body p {
+  color: #333;
+  margin-bottom: 12px;
+  line-height: 1.6;
+}
+
+.desc-body ul {
+  padding-left: 20px;
+  color: #333;
+  margin-top: 10px;
+}
+
+.desc-body li {
+  margin-bottom: 8px;
+}
+
+#category-breadcrumb {
+  font-size: 16px;
+  color: #000;
+}
+
+#category-breadcrumb i {
+  margin: 0 2px;
+  font-size: 15px;
+  color: #00b5ff;
+}
+
+/* ========== SEARCH RESULTS ========== */
 
 .search-result-card {
   display: flex;
   align-items: center;
   gap: 14px;
-  background: #ffffff;
+  background: #fff;
   margin-bottom: 14px;
   padding: 10px;
   border-radius: 15px;
@@ -659,12 +586,10 @@ border-radius: 20px;
   cursor: pointer;
 }
 
-/* Hover */
 .search-result-card:hover {
   transform: scale(1.02);
 }
 
-/* IMAGE */
 .search-result-card img {
   width: 60px;
   height: 60px;
@@ -673,14 +598,12 @@ border-radius: 20px;
   flex-shrink: 0;
 }
 
-/* TEXT AREA */
 .search-game-info {
   display: flex;
   flex-direction: column;
   justify-content: center;
 }
 
-/* GAME TITLE */
 .search-game-info h3 {
   margin: 0;
   font-size: 18px;
@@ -689,7 +612,6 @@ border-radius: 20px;
   line-height: 1.2;
 }
 
-/* 🔥 DEVELOPER NAME */
 .search-game-info .search-developer {
   margin-top: 4px;
   font-size: 13px;
@@ -698,99 +620,102 @@ border-radius: 20px;
   line-height: 1.2;
 }
 
-/* OPTIONAL TEXT */
 .search-game-info p {
   margin-top: 4px;
   font-size: 14px;
   color: #777;
 }
 
-#search-result-card .scroll-container::-webkit-scrollbar {
-  display: none;
-}
-
 #search-result-card {
   height: 86vh;
   overflow-y: auto;
 }
- 
- 
- /* =========================
-   🔥 ONLY SEARCH RESULTS
-========================= */
 
-.search-result-card {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  background: #ffffff;
-  margin-bottom: 14px;
-  padding: 10px;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-  transition: 0.2s;
+#search-result-card .scroll-container::-webkit-scrollbar {
+  display: none;
+}
+
+#voiceSearchBtn {
+  font-size: 30px;
+  color: #4facfe;
   cursor: pointer;
 }
 
-/* Hover */
-.search-result-card:hover {
-  transform: scale(1.02);
+/* ========== VOICE SEARCH POPUP ========== */
+
+#voicePopup {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.35);
+  z-index: 999999;
+  backdrop-filter: blur(3px);
 }
 
-/* IMAGE */
-.search-result-card img {
-  width: 60px;
-  height: 60px;
-  border-radius: 10px;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-
-/* TEXT AREA */
-.search-game-info {
+.voice-box {
+  width: 280px;
+  height: 280px;
+  background: #1b1b1b;
+  border-radius: 28px;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
 }
 
-/* GAME TITLE */
-.search-game-info h3 {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 700;
-  color: #0d2240;
-  line-height: 1.2;
+.voice-circle {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  border: 2px solid white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: pulse 1.5s infinite;
 }
 
-/* 🔥 DEVELOPER NAME */
-.search-game-info .search-developer {
-  margin-top: 4px;
-  font-size: 13px;
-  color: #8d8d8d;
-  font-weight: 500;
-  line-height: 1.2;
+.voice-circle i {
+  font-size: 40px;
 }
 
-/* OPTIONAL TEXT */
-.search-game-info p {
-  margin-top: 4px;
-  font-size: 14px;
-  color: #777;
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.08);
+  }
+
+  100% {
+    transform: scale(1);
+  }
 }
 
-#search-result-card .scroll-container::-webkit-scrollbar {
-  display: none;
+#voiceBtn,
+#voiceSearchBtn.listening {
+  color: #00d66b;
 }
 
-#search-result-card {
-  height: 86vh;
-  overflow-y: auto;
+/* ========== FOOTER ========== */
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #ccc;
+  font-size: 0.9em;
+  margin-top: 20px;
 }
- #voiceSearchBtn{
-   font-size: 30px;
-   
  }
- 
+
+
+
+
   </style>  
 </head>  
 <body>  
@@ -1666,87 +1591,7 @@ function wait(ms) {
 
 </div>
 
-<style>
 
-#voicePopup{
-
-position:fixed;
-inset:0;
-
-display:none;
-
-justify-content:center;
-align-items:center;
-
-background:rgba(0,0,0,0.35);
-
-z-index:999999;
-
-backdrop-filter:blur(3px);
-
-}
-
-.voice-box{
-
-width:280px;
-height:280px;
-
-background:#1b1b1b;
-
-border-radius:28px;
-
-display:flex;
-flex-direction:column;
-
-justify-content:center;
-align-items:center;
-
-text-align:center;
-
-color:white;
-
-}
-
-.voice-circle{
-
-width:95px;
-height:95px;
-
-border-radius:50%;
-
-border:2px solid white;
-
-display:flex;
-justify-content:center;
-align-items:center;
-
-animation:pulse 1.5s infinite;
-
-}
-
-.voice-circle i{
-
-font-size:40px;
-
-}
-
-@keyframes pulse{
-
-0%{
-transform:scale(1);
-}
-
-50%{
-transform:scale(1.08);
-}
-
-100%{
-transform:scale(1);
-}
-
-}
-
-</style>
  <script>
 
 /* =========================
