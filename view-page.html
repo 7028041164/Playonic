@@ -517,7 +517,6 @@ h3 { color: #fff; }
 }
 
 
-
 @media screen and (min-width: 768px) and (orientation:landscape){
   .desktop-banner-box {
     margin-left: 160px;
@@ -580,9 +579,76 @@ h3 { color: #fff; }
 }
 
 
+
+ /* laptop widget and heading box */
+ @media screen and (min-width: 1100px) {
+  .desktop-banner-box {
+    margin-left: 457px;
+    margin-top: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 14px 14px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+  }
+  
+  .game-banner-left img {
+    width: 80px;
+    height: 80px;
+    border-radius: 14px;
+    object-fit: cover;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    margin-left: 4px;
+    
+  }
+  
+  .game-banner-center {
+    flex-grow: 1;
+    margin-left: 15px;
+  }
+  
+  .game-banner-center h2 {
+    margin: 0;
+    font-size: 20px;
+    color: #1e3c72;
+  }
+  
+  .game-banner-center p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    color: #777;
+  }
+  
+  .game-banner-right i {
+    font-size: 22px;
+    margin-left: 15px;
+    color: #4facfe;
+    cursor: pointer;
+    transition: transform 0.3s;
+  }
+  
+  .game-banner-right i:hover {
+    transform: scale(1.2);
+  }
+  
+  /* Hide .page-heading-box */
+  .page-heading-box {
+    display: none;
+  }
+  .poki-widget{
+    left: 287px !important;
+  }
+}
+
+
+
+
 /* Mobile: hide the banner */
 @media screen and (max-width: 767px) {
-  .desktop-banner-box {#42445A
+  .desktop-banner-box {
     display: none;
   }
 }
