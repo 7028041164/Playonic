@@ -507,9 +507,6 @@ h3 { color: #fff; }
   min-height: 110px;
   box-sizing: border-box;
   padding: 18px;
-  border: 2px dashed #69a9ff;
-  border-radius: 14px;
-  background: linear-gradient(135deg, #102c62, #174a8c);
   color: white;
   display: flex;
   flex-direction: column;
@@ -596,3 +593,695 @@ h3 { color: #fff; }
     padding: 6px;
   }
 }
+
+
+
+
+
+ 
+/* ===== PLAYONIC PUZZLE PROMO BANNER ===== */
+
+.playonic-puzzle-promo {
+  width: calc(100% - 24px);
+  max-width: 728px;
+  margin: 24px auto;
+  box-sizing: border-box;
+}
+
+.playonic-puzzle-promo *,
+.playonic-puzzle-promo *::before,
+.playonic-puzzle-promo *::after {
+  box-sizing: border-box;
+}
+
+.playonic-puzzle-promo .ad {
+  --c1: #0077b6;
+  --c2: #06d6a0;
+  --bg: #001a24;
+  --glow: 6,214,160;
+  --hi: #caffbf;
+
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  text-decoration: none;
+  color: #fff;
+  font-family: system-ui, sans-serif;
+
+  background:
+    radial-gradient(circle at 12% 15%, var(--c1), transparent 55%),
+    radial-gradient(circle at 92% 92%, var(--c2), transparent 50%),
+    var(--bg);
+
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 8px;
+  box-shadow: inset 0 0 18px rgba(var(--glow),.3);
+}
+
+.playonic-puzzle-promo .ad:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    transparent 40%,
+    rgba(255,255,255,.09) 50%,
+    transparent 60%
+  );
+  transform: translateX(-100%);
+  animation: pn-sweep 5s infinite;
+  pointer-events: none;
+}
+
+.playonic-puzzle-promo .logo {
+  width: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 0 8px rgba(var(--glow),.9));
+  flex: none;
+}
+
+.playonic-puzzle-promo .t {
+  position: relative;
+  overflow: hidden;
+  flex: none;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  background: var(--c1);
+  box-shadow: 0 6px 14px rgba(0,0,0,.55);
+  animation: pn-float 3.2s ease-in-out infinite;
+}
+
+.playonic-puzzle-promo .s {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  animation: pn-slide 12s infinite backwards;
+  animation-delay: calc(var(--i)*3s - var(--o,0s));
+}
+
+.playonic-puzzle-promo .s:nth-child(1) {
+  --i: 0;
+  background-image: url("https://playonic.netlify.app/images/Brainout.webp");
+}
+.playonic-puzzle-promo .s:nth-child(2) {
+  --i: 1;
+  background-image: url("https://playonic.netlify.app/images/Braindom.webp");
+}
+.playonic-puzzle-promo .s:nth-child(3) {
+  --i: 2;
+  background-image: url("https://playonic.netlify.app/images/ColorWaterSort3d.webp");
+}
+.playonic-puzzle-promo .s:nth-child(4) {
+  --i: 3;
+  background-image: url("https://playonic.netlify.app/images/PipePuzzle.webp");
+}
+
+.playonic-puzzle-promo .hl {
+  display: block;
+  font-weight: 900;
+  line-height: 1.1;
+  text-shadow: 0 2px 8px rgba(0,0,0,.6);
+}
+
+.playonic-puzzle-promo .hl em {
+  font-style: normal;
+  color: var(--hi);
+}
+
+.playonic-puzzle-promo .sub {
+  display: block;
+  opacity: .92;
+  line-height: 1.3;
+}
+
+.playonic-puzzle-promo .free {
+  display: inline-block;
+  background: rgb(var(--glow));
+  color: #00101a;
+  font-weight: 900;
+  border-radius: 4px;
+  padding: 1px 6px;
+  font-size: 10px;
+  text-transform: uppercase;
+  vertical-align: middle;
+}
+
+.playonic-puzzle-promo .cta {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(#ffe08a,#ffb703);
+  color: #1a1000;
+  font-weight: 900;
+  border-radius: 999px;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.playonic-puzzle-promo .cta:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -60%;
+  width: 40%;
+  height: 100%;
+  background: rgba(255,255,255,.75);
+  transform: skewX(-20deg);
+  animation: pn-shine 2.8s infinite;
+}
+
+/* Desktop: 728 x 90 */
+.playonic-puzzle-promo .ad-728x90 {
+  width: 100%;
+  max-width: 728px;
+  height: 90px;
+  padding: 0 14px;
+  gap: 12px;
+}
+
+.playonic-puzzle-promo .ad-728x90 .logo {
+  height: 42px;
+}
+
+.playonic-puzzle-promo .ad-728x90 .t {
+  width: 68px;
+  height: 68px;
+}
+
+.playonic-puzzle-promo .ad-728x90 .t:nth-of-type(1) {
+  transform: rotate(-4deg);
+}
+
+.playonic-puzzle-promo .ad-728x90 .t:nth-of-type(3) {
+  transform: rotate(3deg);
+}
+
+.playonic-puzzle-promo .ad-728x90 .txt {
+  flex: 1;
+  min-width: 0;
+}
+
+.playonic-puzzle-promo .ad-728x90 .hl {
+  font-size: 24px;
+}
+
+.playonic-puzzle-promo .ad-728x90 .sub {
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.playonic-puzzle-promo .ad-728x90 .cta {
+  padding: 12px 22px;
+  font-size: 15px;
+}
+
+/* Mobile: 320 x 50 */
+.playonic-puzzle-promo .ad-320x50 {
+  width: 100%;
+  max-width: 320px;
+  height: 50px;
+  padding: 0 6px;
+  gap: 6px;
+}
+
+.playonic-puzzle-promo .ad-320x50 .logo {
+  height: 26px;
+}
+
+.playonic-puzzle-promo .ad-320x50 .t {
+  width: 38px;
+  height: 38px;
+  border-width: 1.5px;
+  border-radius: 7px;
+}
+
+.playonic-puzzle-promo .ad-320x50 .txt {
+  flex: 1;
+  min-width: 0;
+}
+
+.playonic-puzzle-promo .ad-320x50 .hl {
+  font-size: 12.5px;
+}
+
+.playonic-puzzle-promo .ad-320x50 .sub {
+  font-size: 10px;
+}
+
+.playonic-puzzle-promo .ad-320x50 .cta {
+  padding: 7px 11px;
+  font-size: 12px;
+}
+
+/* Switch banners by screen size */
+.playonic-puzzle-promo .puzzle-mobile {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .playonic-puzzle-promo {
+    width: calc(100% - 24px);
+    margin: 18px auto;
+  }
+
+  .playonic-puzzle-promo .puzzle-desktop {
+    display: none;
+  }
+
+  .playonic-puzzle-promo .puzzle-mobile {
+    display: flex;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 350px) {
+  .playonic-puzzle-promo .ad-320x50 {
+    gap: 4px;
+    padding: 0 4px;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .logo {
+    display: none;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .t {
+    width: 34px;
+    height: 34px;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .cta {
+    padding: 6px 7px;
+    font-size: 11px;
+  }
+}
+
+/* Animation */
+@keyframes pn-slide {
+  0% { opacity: 0; }
+  4%, 21% { opacity: 1; }
+  25%, 100% { opacity: 0; }
+}
+
+@keyframes pn-float {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -5px; }
+}
+
+@keyframes pn-shine {
+  0% { left: -60%; }
+  60%, 100% { left: 130%; }
+}
+
+@keyframes pn-sweep {
+  0% { transform: translateX(-100%); }
+  40%, 100% { transform: translateX(100%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .playonic-puzzle-promo .ad *,
+  .playonic-puzzle-promo .ad:before {
+    animation: none !important;
+  }
+
+  .playonic-puzzle-promo .s:nth-child(1) {
+    opacity: 1;
+  }
+}
+ 
+/* FIX: Fit Puzzle Banner inside dummy ad container */
+
+.playonic-ad-container {
+  width: calc(100% - 24px);
+  max-width: 728px;
+  margin: 18px auto;
+  box-sizing: border-box;
+}
+
+.playonic-ad-placeholder {
+  width: 100%;
+  min-width: 0;
+  padding: 8px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.playonic-puzzle-promo {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.playonic-puzzle-promo .ad {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.playonic-puzzle-promo .ad-728x90 {
+  width: 100%;
+  height: 90px;
+}
+
+/* Mobile: fill available container width */
+@media screen and (max-width: 767px) {
+  .playonic-ad-container {
+    width: calc(100% - 16px);
+    margin: 14px auto;
+  }
+
+  .playonic-ad-placeholder {
+    padding: 5px;
+  }
+
+  .playonic-puzzle-promo .puzzle-desktop {
+    display: none;
+  }
+
+  .playonic-puzzle-promo .puzzle-mobile {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    height: 54px;
+    padding: 0 6px;
+    gap: 6px;
+    margin: 0 auto;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .logo {
+    height: 25px;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .t {
+    width: 34px;
+    height: 38px;
+    flex-shrink: 0;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .txt {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .hl {
+    font-size: clamp(10px, 3.2vw, 12.5px);
+    white-space: nowrap;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .sub {
+    font-size: clamp(8px, 2.5vw, 10px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .playonic-puzzle-promo .ad-320x50 .cta {
+    padding: 6px 8px;
+    font-size: 10px;
+    flex-shrink: 0;
+  }
+}
+
+
+
+
+ 
+/* Mobile: remove excess space around Playonic puzzle banner */
+@media screen and (max-width: 767px) {
+
+  .playonic-ad-container {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 4px auto !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .playonic-ad-label {
+    margin: 0 0 6px !important;
+    padding: 0 !important;
+    line-height: 12px !important;
+  }
+
+  .playonic-ad-placeholder,
+  .playonic-puzzle-promo {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .playonic-puzzle-promo .puzzle-mobile {
+    height: 54px !important;
+    margin: 0 !important;
+  }
+}
+
+
+ 
+/* Mobile: remove excess space around Playonic puzzle banner */
+@media screen and (max-width: 1100px) {
+
+  .playonic-ad-container {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 4px auto !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .playonic-ad-label {
+    margin: 0 0 6px !important;
+    padding: 0 !important;
+    line-height: 12px !important;
+  }
+
+  .playonic-ad-placeholder,
+  .playonic-puzzle-promo {
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .playonic-puzzle-promo .puzzle-mobile {
+    height: 54px !important;
+    margin: 0 !important;
+  }
+}
+
+/* ===== END PUZZLE PROMO ===== */
+ 
+ 
+/* ===== PLAYONIC SCARY GAMES THEME ===== */
+
+.playonic-puzzle-promo .th-scary {
+  --c1: #3d0066;
+  --c2: #b00020;
+  --bg: #0a0010;
+  --glow: 255,60,90;
+  --hi: #ff6b81;
+}
+
+.playonic-puzzle-promo .th-scary .s:nth-child(1) {
+  background-image: url("https://playonic.netlify.app/images/Granny.webp");
+}
+
+.playonic-puzzle-promo .th-scary .s:nth-child(2) {
+  background-image: url("https://playonic.netlify.app/images/GrannyChapter3HighSchool.webp");
+}
+
+.playonic-puzzle-promo .th-scary .s:nth-child(3) {
+  background-image: url("https://playonic.netlify.app/images/Scaryteacher3d.webp");
+}
+
+.playonic-puzzle-promo .th-scary .s:nth-child(4) {
+  background-image: url("https://playonic.netlify.app/images/SquidGame.webp");
+}
+
+/* Scary banner background */
+.playonic-puzzle-promo .th-scary {
+  background:
+    radial-gradient(
+      circle at 12% 15%,
+      var(--c1) 0,
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 92% 92%,
+      var(--c2) 0,
+      transparent 50%
+    ),
+    var(--bg);
+}
+
+/* Keep existing mobile spacing fix */
+@media screen and (max-width: 767px) {
+  .playonic-ad-container {
+    margin: 4px auto !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  .playonic-ad-placeholder {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .playonic-puzzle-promo {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .playonic-puzzle-promo .puzzle-mobile {
+    margin: 0 !important;
+  }
+}
+
+/* Add a little space above Scary Games ad */
+@media screen and (max-width: 767px) {
+  .playonic-ad-container {
+    margin-top: 12px !important;
+  }
+}
+ /* end scary games ad*/
+ 
+ 
+ 
+/* ===== PLAYONIC DRIFT & RACING THEME ===== */
+
+.playonic-puzzle-promo .th-race {
+  --c1: #d00000;
+  --c2: #ff9e00;
+  --bg: #1a0500;
+  --glow: 255,158,0;
+  --hi: #fff275;
+
+  background:
+    radial-gradient(
+      circle at 12% 15%,
+      var(--c1) 0,
+      transparent 55%
+    ),
+    radial-gradient(
+      circle at 92% 92%,
+      var(--c2) 0,
+      transparent 50%
+    ),
+    var(--bg);
+}
+
+/* Racing game thumbnails */
+.playonic-puzzle-promo .th-race .s:nth-child(1) {
+  background-image:
+    url("https://playonic.netlify.app/images/Motox3mWinter.webp");
+}
+
+.playonic-puzzle-promo .th-race .s:nth-child(2) {
+  background-image:
+    url("https://playonic.netlify.app/images/UltimateFlyingCar.webp");
+}
+
+.playonic-puzzle-promo .th-race .s:nth-child(3) {
+  background-image:
+    url("https://playonic.netlify.app/images/DragRacingClub.webp");
+}
+
+.playonic-puzzle-promo .th-race .s:nth-child(4) {
+  background-image:
+    url("https://playonic.netlify.app/images/Moto x3m.webp");
+}
+ 
+ .playonic-puzzle-promo .th-race .s:nth-child(5) {
+  background-image:
+    url("https://playonic.netlify.app/images/CarsArena.webp");
+}
+ 
+/* Preserve mobile spacing and top margin */
+@media screen and (max-width: 767px) {
+  .playonic-ad-container {
+    margin-top: 12px !important;
+    margin-bottom: 4px !important;
+    padding: 0 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+
+  .playonic-ad-placeholder {
+    margin: 0 !important;
+    padding: 0 !important;
+    border: none !important;
+    background: transparent !important;
+  }
+
+  .playonic-puzzle-promo {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .playonic-puzzle-promo .puzzle-mobile {
+    margin: 0 !important;
+  }
+}
+ /*end drift game ad */
+ 
+/* FIX: Puzzle & Scary desktop banner text clipping */
+@media screen and (min-width: 768px) {
+
+  .playonic-puzzle-promo .ad-728x90 {
+    height: 90px !important;
+    min-height: 90px !important;
+    padding: 0 12px !important;
+    gap: 10px !important;
+    align-items: center !important;
+    overflow: hidden !important;
+  }
+
+  .playonic-puzzle-promo .ad-728x90 .txt {
+    flex: 1 1 0 !important;
+    min-width: 0 !important;
+    overflow: hidden !important;
+    padding: 5px 0 !important;
+  }
+
+  .playonic-puzzle-promo .ad-728x90 .hl {
+    font-size: 21px !important;
+    line-height: 1.2 !important;
+    margin: 0 !important;
+    overflow-wrap: anywhere;
+  }
+
+  .playonic-puzzle-promo .ad-728x90 .sub {
+    font-size: 11px !important;
+    line-height: 1.3 !important;
+    margin-top: 3px !important;
+    overflow-wrap: anywhere;
+  }
+
+  .playonic-puzzle-promo .ad-728x90 .logo {
+    height: 36px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .playonic-puzzle-promo .ad-728x90 .t {
+    width: 60px !important;
+    height: 60px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .playonic-puzzle-promo .ad-728x90 .cta {
+    padding: 10px 14px !important;
+    font-size: 13px !important;
+    flex-shrink: 0 !important;
+  }
+}
+/* FIX: Puzzle & Scary desktop banner text clipping code end */
