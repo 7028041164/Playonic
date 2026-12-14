@@ -1524,6 +1524,16 @@
     "tags": ["Multiplayer","Detective","Puzzle"],
     "category": ["2player","detective","popular","multiplayer","strategy","Adventure","party","brain"],
 "developer": "Playonic"
+  },
+  {
+    "id": "151",
+    "title": "Scary Jigsaw puzzle",
+    "link": "https://onlinejigsawpuzzles.net/embed/halloween-scary-horror/",
+    "img": "images/ScaryJigsaw.webp",
+    "description": "<div><strong>Mobile:-</strong> Yes</div><div><strong>Released:-</strong> 15 December 2024 <div> <strong>Technology:-</strong> Unity (WEBGL)<div> <strong>Platform:-</strong> Browser (Desktop, Mobile & tablet)</div> <hr><b style='font-size:22px;color:#ff9800;'>🎃 Halloween Scary Horror 🕸️</b><br><br>Enter a spooky world of mystery with Halloween Scary Horror! 🦇 Solve an exciting jigsaw puzzle by connecting scattered pieces and revealing a creepy Halloween picture. Test your observation skills, explore the mysterious artwork, and enjoy a fun brain-teasing challenge!<br><br><b style='font-size:20px;'>🎯 Objective</b><br>Put all the puzzle pieces in their correct positions to complete the Halloween picture.<br><br><b style='font-size:20px;'>🎮 Gameplay</b><br>Examine the puzzle pieces, match their shapes and patterns, and arrange them to reveal the complete spooky artwork.<br><br><b style='font-size:20px;'>💡 Tips & Tricks</b><br>• Start with the corner and edge pieces.<br>• Match similar colours and patterns.<br>• Solve smaller sections one at a time.<br><br><b style='font-size:20px;'>✨ Features</b><br>• Spooky Halloween-themed puzzle 🎃<br>• Brain-teasing jigsaw gameplay 🧩<br>• Improves observation and pattern recognition<br>• Fun puzzle challenge for Halloween fans<br>• Play directly in your browser<br><br><b style='font-size:20px;'>🕹️ Controls</b><br><b>PC:</b> Use your mouse to select and drag puzzle pieces.<br><b>Mobile:</b> Touch and drag the pieces if supported by the game.<br><br><b style='font-size:20px;'>🌟 Why Play Halloween Scary Horror?</b><br>Enjoy a spooky puzzle adventure filled with Halloween vibes! Challenge your mind, connect the scattered pieces, and reveal the mysterious picture one move at a time.<br><br><hr><span style='font-size:14px;color:#888;'>Game credit: OnlineJigsawPuzzles.net. All rights belong to their respective owners.</span>",
+    "tags": ["Puzzle","Jigsaw"],
+    "category": ["puzzle","classic", "brain", "jigsawpuzzle","scary"],
+"developer": "OnlineJigsawPuzzles.net"
   }
   
   
