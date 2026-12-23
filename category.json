@@ -159,7 +159,7 @@
     "icon": "category/brainrot.png",
 "tags": ["Brainrot Games"]
   },
-  "bubble": {
+  "bubbleshooter": {
     "title": "Bubble Games",
     "description": "Bubble shooting aur matching games mein high score banao.",
     "icon": "category/bubble.png",
@@ -196,7 +196,7 @@
     "tags": ["Cat Games"]
   },
   "checker": {
-    "title": "Checkers Games",
+    "title": "Checker Games",
     "description": "Classic checkers board game online khelo aur strategy dikhao.",
     "icon": "category/checker.png",
 "tags": ["Checker Games"]
@@ -232,7 +232,7 @@
 "tags": ["Clicker Games"]
   },
   "co.op": {
-    "title": "Co-op Games",
+    "title": "Co.op Games",
     "description": "Dost ke saath milkar teamwork wale co-op games khelo.",
     "icon": "category/coop.png",
 "tags": ["Co-op Games"]
@@ -358,7 +358,7 @@
     "icon": "category/easy.png",
     "tags": ["Easy Games"]
   },
-  "education": {
+  "educational": {
     "title": "Educational Games",
     "description": "Learning ke saath fun games khelo aur knowledge badhao.",
     "icon": "category/education.png",
@@ -424,17 +424,17 @@
     "icon": "category/gta.png",
     "tags": ["GTA Games"]
   },
-  "gamesforboys": {
-    "title": "Games for Boys",
+  "gameforboys": {
+    "title": "Game for Boys",
     "description": "Boys ke liye specially selected action aur adventure games.",
     "icon": "category/boys.png",
-    "tags": ["Games for Boys"]
+    "tags": ["Game for Boys"]
   },
   "gameforgirls": {
     "title": "Game for Girls",
     "description": "Explore a colorful and creative world of <b>games for girls</b> on Playonic, where fun meets imagination and style.<br>From fashion makeovers and dress-up challenges to cooking, decorating, and story-based adventures, these games offer a wide variety of engaging experiences. Every game is designed to be easy to play while giving you the freedom to express your creativity and enjoy relaxing gameplay.<br><h2 style='color:black;'>Creative and Fun Gameplay</h2>Dive into activities like styling outfits, designing rooms, preparing delicious dishes, and managing virtual characters. These <b>games for girls</b> encourage creativity and let you explore different ideas in a fun and interactive way.<br><h2 style='color:black;'>Relaxing and Enjoyable Experience</h2>Unlike fast-paced action games, these games focus on calm and enjoyable gameplay. You can play at your own pace, experiment with different styles, and enjoy a stress-free gaming experience.<br><h2 style='color:black;'>Wide Variety of Game Types</h2>From makeover and fashion games to simulation and storytelling adventures, every game offers something unique. Whether you like designing, cooking, or exploring stories, there is always something new to try.<br><h2 style='color:black;'>Perfect for All Players</h2><b>Games for girls</b> are designed for players who enjoy creativity, customization, and fun challenges. These games are suitable for all ages and provide a safe and enjoyable environment to play.<br><h2 style='color:black;'>Related Categories</h2><br><a href='ca.html?type=dressup' style='font-weight:bold; font-size:18px;'>👗 Dress Up Games</a><br><a href='ca.html?type=cooking' style='font-weight:bold; font-size:18px;'>🍳 Cooking Games</a><br><a href='ca.html?type=makeover' style='font-weight:bold; font-size:18px;'>💄 Makeover Games</a><br><a href='ca.html?type=simulation' style='font-weight:bold; font-size:18px;'>🏡 Simulation Games</a><br><h2 style='color:black;'>Smooth Experience on Playonic</h2>All <b>games for girls</b> on Playonic run smoothly on both mobile and desktop devices. With a clean design and quick loading, you can easily explore and enjoy your favorite games anytime, anywhere.",
-    "icon": "category/gamesforgirls.png",
-    "tags": ["Games for Girls"]
+    "icon": "category/gameforgirls.png",
+    "tags": ["Game for Girls"]
   },
   "geography": {
     "title": "Geography Games",
@@ -455,7 +455,7 @@
     "tags": ["HTML5 Games"]
   },
   "hideandseek": {
-    "title": "Hide and Seek Games",
+    "title": "Hide & Seek Games",
     "description": "Chhupne aur dhundhne wale fun games enjoy karo.",
     "icon": "category/hideandseek.png",
     "tags": ["Hide and Seek Games"]
@@ -473,7 +473,7 @@
     "tags": ["Halloween Games"]
   },
   "henrystickman": {
-    "title": "Henry Stickman Games",
+    "title": "Henry Stickman",
     "description": "Henry Stickman ke funny aur action packed adventures khelo.",
     "icon": "category/stickman.png",
     "tags": ["Henry Stickman Games"]
