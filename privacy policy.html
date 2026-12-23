@@ -58,12 +58,20 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
     }
 
-    .logo {
-      font-size: 1.6rem;
-      font-weight: bold;
-      color: #00bfff;
-      text-decoration: none;
-    }
+  .logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.logo img {
+  display: block;
+  width: 150px;
+  height: auto;
+  max-height: 55px;
+  object-fit: contain;
+}
 
     nav {
       display: flex;
@@ -195,7 +203,9 @@
 <body>
 
   <header>
-    <a class="logo" href="index.html">Playonic</a>
+<a class="logo" href="index.html" aria-label="Playonic Home">
+  <img src="/images/playonic.webp" alt="Playonic Logo">
+</a>
 
 
   </header>
