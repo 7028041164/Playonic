@@ -852,8 +852,7 @@ footer {
    <!-- Playonic AdsTerra Banner -->
 <section class="playonic-ad-container">
   <div class="playonic-ad-label">ADVERTISEMENT</div>
-
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2164789176164171"
+ <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2164789176164171"
      crossorigin="anonymous"></script>
 <!-- Fixed -->
 <ins class="adsbygoogle"
@@ -863,20 +862,11 @@ footer {
 <script>
      (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
-  </div>
+  
 </section>
 <!-- End Playonic AdsTerra Banner -->
 
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2164789176164171"
-     crossorigin="anonymous"></script>
-<!-- Fixed -->
-<ins class="adsbygoogle"
-     style="display:inline-block;width:728px;height:90px"
-     data-ad-client="ca-pub-2164789176164171"
-     data-ad-slot="4811467100"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
+
 
 
   
@@ -954,10 +944,20 @@ footer {
   <!-- JavaScript footer -->
 <script>
   (function () {
-    const params = new URLSearchParams(window.location.search);  
-const category = params.get("type");  
+ 
+const params = new URLSearchParams(window.location.search);
+
+const pathParts = window.location.pathname
+  .split("/")
+  .filter(Boolean);
+
+const category =
+  params.get("type") ||
+  (pathParts[0] === "c" ? pathParts[1] : null);
+
+console.log("Category:", category);
+console.log("Path:", window.location.pathname);
   
-console.log("Category:", category);  
        
     const searchIconWidget = document.querySelector('.search-icon-widget');
     const searchOverlay = document.getElementById('searchOverlay');

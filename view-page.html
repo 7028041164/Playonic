@@ -1054,6 +1054,7 @@ h3 { color: #fff; }
   </div>
 </div>
   
+
    <!-- White Box Title Next to Widget -->  
 <!-- White Box Title Next to Widget -->
 <div class="wrapper">
@@ -1065,48 +1066,20 @@ h3 { color: #fff; }
 </div>
 </div>
 
- <!-- Game Card with Left and Right Ads -->
-<div class="game-layout">
-
-  <!-- Left Ad -->
-  <aside class="game-side-ad">
- <script src="js/ads160x600.js"></script>
-  </aside>
-
-  <!-- Main Game Card -->
+<!-- Game Thumbnail with Play Button -->
+<div class="wrapper">
   <div class="game-main-thumbnail">
     <img id="main-thumb" src="" alt="">
-
-    <div class="play-overlay" id="playNowbtn">
-      <div style="text-align:center;">
-        <div style="background:white;color:#1e3c72;border-radius:50%;padding:12px 14px;display:inline-block;">
+    <div class="play-overlay" id="playNowbtn" onclick="alert('Game will open!')">
+      <div style="text-align: center;">
+        <div style="background: white; color: #1e3c72; border-radius: 50%; padding: 12px 14px; display: inline-block;">
           <i class="fas fa-play fa-lg"></i>
         </div>
-        <div style="margin-top:8px;font-size:19px;font-weight:600;">
-          Play Now
-        </div>
+        <div style="margin-top: 8px; font-size: 19px; font-weight: 600;">Play Now</div>
       </div>
     </div>
   </div>
-
-  <!-- Right Ad -->
-  <aside class="game-side-ad">
-    <script src="/js/ads160x600.js"></script>
-  </aside>
-
 </div>
-  <!-- Playonic AdsTerra Banner -->
-<section class="playonic-ad-container">
-  <div class="playonic-ad-label">ADVERTISEMENT</div>
-
-  <div class="playonic-ad-placeholder"
-       style="display:flex; justify-content:center; align-items:center; min-height:90px;">
-
-    <script src="/js/ads728x90.js"></script>
-
-  </div>
-</section>
-<!-- End Playonic AdsTerra Banner -->
 
 <!-- Suggested Games Section -->
 <div class="wrapper">
@@ -1118,18 +1091,6 @@ h3 { color: #fff; }
   </div>
 </div>
   
-  <!-- Playonic AdsTerra Banner -->
-<section class="playonic-ad-container">
-  <div class="playonic-ad-label">ADVERTISEMENT</div>
-
-  <div class="playonic-ad-placeholder"
-       style="display:flex; justify-content:center; align-items:center; min-height:90px;">
-
-    <script src="/js/ads728x90.js"></script>
-
-  </div>
-</section>
-<!-- End Playonic AdsTerra Banner -->
 
   
 <!-- Description Section -->
@@ -1383,22 +1344,121 @@ if (searchOverlay) searchOverlay.appendChild(resultContainer);
 
   })();
 </script>
+
+  <!---slug-->
+  
+  <script>
+  window.playonicSlugify = function(title) {
+    return String(title || "")
+      .toLowerCase()
+      .trim()
+      .replace(/&/g, " and ")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  };
+  
+  window.getPlayonicGame = function(games) {
+    const path = window.location.pathname;
+    const params = new URLSearchParams(window.location.search);
+    
+    // Clean URL: /g/brain-out
+    if (/\/g\/[^/]+\/?$/.test(path)) {
+      const slug = path.split("/").filter(Boolean).pop();
+      
+      return games.find(
+        game => window.playonicSlugify(game.title) === slug
+      ) || null;
+    }
+    
+    // Backward compatibility: ?id=58
+    const requestedId = params.get("id");
+    
+    if (requestedId !== null) {
+      return games.find(
+        game => String(game.id) === requestedId
+      ) || null;
+    }
+    
+    // Existing navigation system
+    const savedId = localStorage.getItem("selectedGameId");
+    
+    if (savedId !== null) {
+      return games.find(
+        game => String(game.id) === String(savedId)
+      ) || games[0] || null;
+    }
+    
+    return games.find(
+      game => String(game.id) === "3"
+    ) || games[0] || null;
+  };
+</script>
   
   
+  <script>
+  window.playonicSlugify = function(title) {
+    return String(title || "")
+      .toLowerCase()
+      .trim()
+      .replace(/&/g, " and ")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  };
   
-  
+  window.getPlayonicGame = function(games) {
+    const path = window.location.pathname;
+    const params = new URLSearchParams(window.location.search);
+    
+    if (/\/g\/[^/]+\/?$/.test(path)) {
+      const slug = path.split("/").filter(Boolean).pop();
+      
+      return games.find(
+        game => window.playonicSlugify(game.title) === slug
+      ) || null;
+    }
+    
+    const requestedId = params.get("id");
+    
+    if (requestedId !== null) {
+      return games.find(
+        game => String(game.id) === requestedId
+      ) || null;
+    }
+    
+    const savedId = localStorage.getItem("selectedGameId");
+    
+    if (savedId !== null) {
+      return games.find(
+        game => String(game.id) === String(savedId)
+      ) || games[0] || null;
+    }
+    
+    return games.find(
+      game => String(game.id) === "3"
+    ) || games[0] || null;
+  };
+</script>
  <!--- vp load -->
  
 <script>
   (function() {
   // Consistent key with lowercase 'd'
-  const gameID = localStorage.getItem('selectedGameId') || '3';
-
   fetch('games.json')
-    .then(res => res.json())
-    .then(games => {
-      const game = games.find(g => g.id === gameID) || games[0];
-
+  .then(res => res.json())
+  .then(games => {
+      const game = window.getPlayonicGame(games);
+      
+      if (!game) {
+        document.getElementById('pageHeading').textContent =
+          'Game not found';
+        document.getElementById('descTitle').textContent =
+          'Game not found';
+        return;
+      }
+      
+      // Existing ID-based system ko compatible rakho
+      localStorage.setItem('selectedGameId', String(game.id));
+      
       // Desktop Banner
       const bannerImg = document.querySelector('.desktop-banner-box .game-banner-left img');
       const bannerTitle = document.querySelector('.desktop-banner-box .game-banner-center h2');
@@ -1540,14 +1600,62 @@ document.addEventListener("DOMContentLoaded", function() {
   }
 
   // Load game data
-  fetch('games.json').then(res => res.json()).then(games => {
-    const gameID = localStorage.getItem('selectedGameId');
-    currentGameData = games.find(g => g.id == gameID);
-    if (currentGameData) currentGameLink = currentGameData.link;
-  });
+  fetch('games.json')
+  .then(res => res.json())
+  .then(games => {
+    currentGameData = window.getPlayonicGame(games);
+    
+    if (currentGameData) {
+      localStorage.setItem(
+        'selectedGameId',
+        String(currentGameData.id)
+      );
+      
+      currentGameLink = currentGameData.link;
+    }
+  })
+  .catch(err => console.error('Game load error:', err));
 
   // Play button
-let gameStartTime = null; // ✅ global variable
+
+ // ✅ Save the game that actually starts
+function savePlayedGame(game) {
+  if (!game || game.id == null) return;
+  
+  let recent = [];
+  
+  try {
+    recent = JSON.parse(
+      localStorage.getItem("recentlyPlayed") || "[]"
+    );
+    
+    if (!Array.isArray(recent)) recent = [];
+  } catch (error) {
+    recent = [];
+  }
+  
+  recent = recent.filter(
+    item => String(item.id) !== String(game.id)
+  );
+  
+  recent.unshift({
+    id: String(game.id),
+    title: game.title,
+    img: game.img
+  });
+  
+  localStorage.setItem(
+    "recentlyPlayed",
+    JSON.stringify(recent.slice(0, 50))
+  );
+  
+  localStorage.setItem(
+    "selectedGameId",
+    String(game.id)
+  );
+}
+
+let gameStartTime = null;
 
 // Play button
 if (playBtn) {
@@ -1574,7 +1682,9 @@ if (playBtn) {
     }
 
     // ✅ GAME START TRACK
+    savePlayedGame(currentGameData);
     gameStartTime = Date.now();
+    
 
     if (typeof gtag === "function") {
       gtag('event', 'game_play', {
@@ -1602,6 +1712,7 @@ if (continueBtn) {
     mobileWarning.style.display = 'none';
 
     // ✅ GAME START TRACK AGAIN
+    savePlayedGame(currentGameData);
     gameStartTime = Date.now();
 
     if (typeof gtag === "function") {

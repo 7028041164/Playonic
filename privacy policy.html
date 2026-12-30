@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,24 +7,20 @@
 
   <title>Privacy Policy | Playonic</title>
 
-  <meta name="description" content="Read Playonic's Privacy Policy to understand how we handle website usage data, cookies, Adsterra advertising, Google Analytics, and third-party games.">
+  <meta name="description" content="Read Playonic's Privacy Policy to learn how Google AdSense, Adsterra, Google Analytics, cookies, and third-party games may process information when you use our website.">
 
   <meta name="robots" content="index, follow">
-
   <link rel="canonical" href="https://playonic.netlify.app/privacy-policy.html">
   <link rel="icon" type="image/png" href="/images/searchlogo.png">
   <link rel="apple-touch-icon" href="/images/searchlogo.png">
 
-  <!-- Google Analytics -->
+  <!-- Google Analytics: Keep your existing measurement ID -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-MB39LPJG4J"></script>
-
   <script>
     window.dataLayer = window.dataLayer || [];
-
     function gtag() {
       dataLayer.push(arguments);
     }
-
     gtag('js', new Date());
     gtag('config', 'G-MB39LPJG4J');
   </script>
@@ -58,37 +55,19 @@
       box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
     }
 
-  .logo {
-  display: inline-flex;
-  align-items: center;
-  text-decoration: none;
-  flex-shrink: 0;
-}
-
-.logo img {
-  display: block;
-  width: 150px;
-  height: auto;
-  max-height: 55px;
-  object-fit: contain;
-}
-
-    nav {
-      display: flex;
+    .logo {
+      display: inline-flex;
       align-items: center;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
-
-    nav a {
-      color: #fff;
-      font-size: 0.95rem;
       text-decoration: none;
-      transition: color 0.3s;
+      flex-shrink: 0;
     }
 
-    nav a:hover {
-      color: #00bfff;
+    .logo img {
+      display: block;
+      width: 150px;
+      height: auto;
+      max-height: 55px;
+      object-fit: contain;
     }
 
     .policy-container {
@@ -101,8 +80,7 @@
       overflow-wrap: anywhere;
     }
 
-    h1,
-    h2 {
+    h1, h2 {
       color: #00bfff;
       line-height: 1.4;
     }
@@ -118,8 +96,7 @@
       margin-bottom: 10px;
     }
 
-    p,
-    li {
+    p, li {
       font-size: 1rem;
       color: #ddd;
     }
@@ -143,11 +120,11 @@
 
     footer {
       width: 100%;
-      background: #111;
-      color: #ccc;
+      background: #fff;
+      color: #333;
       text-align: center;
-      padding: 18px 15px;
-      font-size: 0.9rem;
+      padding: 60px 20px 30px;
+      font-family: "Segoe UI", Arial, sans-serif;
     }
 
     footer p {
@@ -156,9 +133,9 @@
     }
 
     footer a {
-      color: #00bfff;
+      color: #333;
       text-decoration: none;
-      margin: 0 5px;
+      margin: 0 8px;
     }
 
     footer a:hover {
@@ -169,15 +146,6 @@
       header {
         justify-content: center;
         padding: 14px;
-      }
-
-      nav {
-        justify-content: center;
-        gap: 13px;
-      }
-
-      nav a {
-        font-size: 0.88rem;
       }
 
       .policy-container {
@@ -192,9 +160,13 @@
         font-size: 1.2rem;
       }
 
-      p,
-      li {
+      p, li {
         font-size: 0.95rem;
+      }
+
+      footer a {
+        display: inline-block;
+        margin: 7px 8px;
       }
     }
   </style>
@@ -203,11 +175,9 @@
 <body>
 
   <header>
-<a class="logo" href="index.html" aria-label="Playonic Home">
-  <img src="/images/playonic.webp" alt="Playonic Logo">
-</a>
-
-
+    <a class="logo" href="/" aria-label="Playonic Home">
+      <img src="/images/playonic.webp" alt="Playonic Logo">
+    </a>
   </header>
 
   <main class="policy-container">
@@ -215,7 +185,7 @@
     <h1>Privacy Policy</h1>
 
     <p class="last-updated">
-      <strong>Last Updated: December 23, 2026</strong>
+      <strong>Last Updated: December 28, 2026</strong>
     </p>
 
     <p>
@@ -223,75 +193,65 @@
       <a href="https://playonic.netlify.app/">
         https://playonic.netlify.app/
       </a>.
-      We respect the privacy of our visitors and aim to be transparent
-      about how information may be collected, used, and processed when
-      you visit our website, browse games, or contact us.
+      We respect the privacy of our visitors and aim to explain
+      how information may be collected, used, and processed when
+      you visit our website, play games, or contact us.
     </p>
 
     <p>
-      This Privacy Policy explains our practices regarding website
-      usage information, cookies, analytics, advertising, and
-      third-party game services. Where applicable law requires consent,
-      this policy does not replace obtaining that consent.
+      This Privacy Policy covers website usage information,
+      cookies, analytics, advertising, embedded games, and
+      third-party services. It does not replace any consent or
+      other legal requirements that may apply to our website.
     </p>
 
     <h2>1. Information We May Collect</h2>
 
     <p>
       Depending on how you use Playonic and which services are enabled,
-      the following categories of information may be collected:
+      the following types of information may be processed:
     </p>
 
     <ul>
       <li>
         <strong>Usage Data:</strong>
-        Information about pages visited, games opened, referring pages,
-        approximate session duration, and interactions with website
-        features.
+        Pages visited, games opened, referring pages, session duration,
+        and interactions with website features.
       </li>
-
       <li>
         <strong>Technical Information:</strong>
-        Browser type, device and operating system information, IP
-        address, screen characteristics, and similar technical
-        information processed by hosting, analytics, or advertising
-        providers.
+        Browser type, device and operating system information,
+        IP address, screen characteristics, and related technical data.
       </li>
-
       <li>
         <strong>Cookies and Similar Technologies:</strong>
         Information stored or accessed through cookies, pixels,
-        local storage, or similar technologies, depending on the
-        services being used.
+        local storage, and similar technologies.
       </li>
-
       <li>
         <strong>Contact Information:</strong>
         If you contact us, we may receive your name, email address,
-        message, and other information you voluntarily provide.
+        message, and other information you choose to provide.
       </li>
     </ul>
 
     <p>
-      We do not require visitors to create an account simply to browse
-      the website. However, third-party services may process technical
-      or usage information when their content is loaded or used.
+      Playonic does not require visitors to create an account
+      simply to browse the website. However, third-party services
+      may process information when their content or features are used.
     </p>
 
     <h2>2. How We Use Information</h2>
 
-    <p>Information may be used for the following purposes:</p>
+    <p>Information may be processed for purposes such as:</p>
 
     <ul>
       <li>Operating and maintaining the Playonic website.</li>
       <li>Improving website performance, navigation, and usability.</li>
       <li>Understanding website traffic and visitor interactions.</li>
-      <li>Identifying technical errors, abuse, and suspicious activity.</li>
-      <li>Responding to questions, feedback, and support requests.</li>
-      <li>
-        Supporting advertising delivery, ad measurement, and
-        personalization where permitted.
-      </li>
+      <li>Detecting technical errors, abuse, and suspicious activity.</li>
+      <li>Responding to questions and support requests.</li>
+      <li>Delivering and measuring advertisements where permitted.</li>
       <li>Complying with applicable legal obligations.</li>
     </ul>
 
@@ -300,153 +260,198 @@
     <p>
       Playonic uses Google Analytics to understand how visitors
       interact with the website and to help improve its performance.
-      Google Analytics may use cookies and similar technologies to
-      process information such as page views, interactions, device
-      information, and approximate location derived from technical data.
+      Depending on the configuration, Google Analytics may process
+      page views, interactions, device information, cookies,
+      and approximate location information.
     </p>
 
     <p>
-      Information collected through Google Analytics may be processed
-      by Google in accordance with Google's policies and the settings
-      of the services used by Playonic.
+      Google processes information according to its applicable
+      policies and the settings of the services used by Playonic.
+      Analytics data may be retained according to the configured
+      retention settings and Google's applicable practices.
     </p>
 
     <p>
-      For more information, please review
-      <a href="https://policies.google.com/privacy"
-         target="_blank"
-         rel="noopener noreferrer">
-        Google's Privacy Policy
+      For more information, please review:
+    </p>
+
+    <ul>
+      <li>
+        <a href="https://policies.google.com/privacy"
+           target="_blank" rel="noopener noreferrer">
+          Google's Privacy Policy
+        </a>
+      </li>
+      <li>
+        <a href="https://support.google.com/analytics/answer/7318509"
+           target="_blank" rel="noopener noreferrer">
+          Google Analytics privacy information
+        </a>
+      </li>
+    </ul>
+
+    <h2>4. Google AdSense Advertising</h2>
+
+    <p>
+      Playonic uses Google AdSense to display advertisements
+      that help support the operation and maintenance of the website.
+      Google and its advertising partners may use cookies and similar
+      technologies to serve, measure, and manage advertisements.
+    </p>
+
+    <p>
+      Depending on your location, consent choices, browser settings,
+      and advertising configuration, these technologies may process
+      information such as IP address, browser and device information,
+      cookie identifiers, ad interactions, and information about
+      visits to this or other websites.
+    </p>
+
+    <p>
+      Google and its partners may use advertising technologies to
+      deliver personalized advertisements based on browsing activity
+      where permitted. Non-personalized or contextual advertisements
+      may also be displayed, depending on the applicable settings
+      and circumstances.
+    </p>
+
+    <p>
+      Google may use cookies for advertising purposes, including
+      helping deliver and measure ads and limiting repeated
+      advertisements. The technologies and information processed
+      may vary by service and configuration.
+    </p>
+
+    <p>
+      You can review or manage available Google advertising
+      personalization settings here:
+      <a href="https://adssettings.google.com/"
+         target="_blank" rel="noopener noreferrer">
+        Google Ads Settings
+      </a>.
+      You can also learn more about Google's data practices in
+      <a href="https://policies.google.com/technologies/ads"
+         target="_blank" rel="noopener noreferrer">
+        Google's advertising technologies information
       </a>
-      and
-      <a href="https://support.google.com/analytics/answer/7318509"
-         target="_blank"
-         rel="noopener noreferrer">
-        Google Analytics privacy information
+      and its
+      <a href="https://policies.google.com/privacy"
+         target="_blank" rel="noopener noreferrer">
+        Privacy Policy
       </a>.
     </p>
 
-    <h2>4. Advertising and Adsterra</h2>
+    <p>
+      Changing personalized advertising settings does not necessarily
+      stop advertisements from appearing. Available controls and
+      their effects depend on your location, device, account, and
+      the advertising services being used.
+    </p>
+
+    <h2>5. Adsterra Advertising</h2>
 
     <p>
-      Playonic displays advertisements through Adsterra, a third-party
-      advertising network. Advertising helps support the operation
-      and maintenance of our website.
+      Playonic may also display advertisements through Adsterra,
+      a third-party advertising network, where its advertising
+      services are enabled.
     </p>
 
     <p>
-      Adsterra and its advertising partners may use cookies, IP
-      addresses, browser information, device identifiers, or similar
-      technologies to deliver advertisements, measure ad performance,
-      control ad frequency, detect invalid activity, or personalize
-      advertising where permitted.
+      Adsterra and relevant advertising partners may process
+      information such as IP addresses, browser information,
+      device identifiers, cookies, or similar technologies to
+      deliver advertisements, measure performance, manage ad
+      frequency, detect invalid activity, or personalize ads
+      where permitted.
     </p>
 
     <p>
-      The information collected and the technologies used may vary
-      depending on the advertisement, browser settings, advertising
-      configuration, and applicable privacy requirements.
+      The information processed may vary depending on the
+      advertising format, browser settings, service configuration,
+      and applicable privacy requirements.
     </p>
 
     <p>
-      Third-party advertising providers may process information in
-      accordance with their own privacy policies. Playonic does not
-      control every aspect of the data collection and processing
-      carried out by independent advertising providers.
-    </p>
-
-    <p>
-      For further information, please review
+      For further information, review
       <a href="https://adsterra.com/privacy-policy/"
-         target="_blank"
-         rel="noopener noreferrer">
+         target="_blank" rel="noopener noreferrer">
         Adsterra's Privacy Policy
       </a>.
     </p>
 
     <p>
-      Visitors can manage or delete certain cookies through their
-      browser settings. Where applicable law requires consent before
-      non-essential advertising technologies are used, appropriate
-      consent and privacy choice mechanisms should be provided.
+      Playonic does not control every aspect of the data collection
+      or processing carried out by independent advertising providers.
     </p>
 
-    <h2>5. Cookies and Similar Technologies</h2>
+    <h2>6. Cookies and Similar Technologies</h2>
 
     <p>
       Cookies are small text files that websites or third-party
-      services may store in a browser. They can support website
-      functionality, analytics, security, and advertising.
-    </p>
-
-    <p>
-      Depending on the services enabled, Playonic and its providers
-      may use the following categories of technologies:
+      services may store in a browser. Depending on the services
+      enabled, Playonic and its providers may use the following
+      categories of technologies:
     </p>
 
     <ul>
       <li>
         <strong>Essential Technologies:</strong>
-        Technologies needed for certain website functions, security,
-        or service delivery.
+        Technologies needed for certain website functions,
+        security, or service delivery.
       </li>
-
       <li>
         <strong>Analytics Technologies:</strong>
-        Technologies that help measure traffic and understand
+        Technologies used to measure traffic and understand
         website usage.
       </li>
-
       <li>
         <strong>Advertising Technologies:</strong>
-        Technologies that may support ad delivery, measurement,
-        frequency control, and personalization.
+        Technologies used for ad delivery, measurement,
+        frequency management, and personalization where permitted.
       </li>
     </ul>
 
     <p>
-      You can manage or delete cookies through your browser settings.
-      Blocking certain cookies may affect some website features or
-      third-party services.
+      You can manage or delete certain cookies through your
+      browser settings. Blocking cookies may affect some website
+      features or third-party services. Browser settings alone
+      may not control every form of tracking used by third parties.
     </p>
 
     <p>
-      Browser settings alone may not control every form of tracking
-      performed by third-party services. Where legally required,
-      appropriate consent mechanisms must be implemented separately.
+      Where required by applicable law, appropriate consent and
+      privacy choice mechanisms must be implemented for relevant
+      analytics and advertising technologies.
     </p>
 
-    <h2>6. Third-Party Games and Embedded Content</h2>
+    <h2>7. Third-Party Games and Embedded Content</h2>
 
     <p>
-      Playonic provides access to browser games that may be hosted by
-      or embedded from third-party game developers, publishers, and
-      hosting platforms.
+      Playonic provides access to browser games that may be hosted
+      by or embedded from third-party game developers, publishers,
+      and hosting platforms.
     </p>
 
     <p>
-      When you open or play an embedded game, the third-party provider
-      may collect technical information, use cookies or similar
+      When you open or play an embedded game, its provider may
+      collect technical information, use cookies or similar
       technologies, display advertisements, or process information
-      according to its own privacy practices.
+      under its own privacy practices.
     </p>
 
     <p>
-      These activities may be subject to the terms and privacy policies
-      of the respective providers. We encourage visitors to review
-      those policies when available.
+      Playonic does not control the independent privacy practices
+      of external game providers. We encourage visitors to review
+      the relevant providers' privacy policies when available.
     </p>
 
-    <p>
-      Playonic does not control the independent privacy practices of
-      external game providers or websites.
-    </p>
-
-    <h2>7. Sharing and Disclosure of Information</h2>
+    <h2>8. Sharing and Disclosure of Information</h2>
 
     <p>
-      Depending on the services in use, information may be processed
-      or disclosed to the following categories of recipients:
+      Depending on the services in use, information may be
+      processed by or disclosed to the following categories
+      of recipients:
     </p>
 
     <ul>
@@ -454,31 +459,29 @@
         <strong>Service Providers:</strong>
         Website hosting, analytics, security, and technical providers.
       </li>
-
       <li>
         <strong>Advertising Providers:</strong>
-        Adsterra and relevant advertising or measurement partners.
+        Google AdSense, Adsterra, and relevant advertising
+        or measurement partners when enabled.
       </li>
-
       <li>
         <strong>Game Providers:</strong>
         Third-party services accessed when visitors open embedded games.
       </li>
-
       <li>
         <strong>Legal Authorities:</strong>
-        Where disclosure is required by applicable law or a valid
+        Where disclosure is required by applicable law or valid
         legal process.
       </li>
     </ul>
 
     <p>
-      We do not control all information processing performed by
-      third-party services. Their practices are governed by their
-      respective policies, configurations, and applicable laws.
+      These providers may process information under their own
+      policies and applicable legal requirements. Their practices
+      are not entirely controlled by Playonic.
     </p>
 
-    <h2>8. Data Retention and Security</h2>
+    <h2>9. Data Retention and Security</h2>
 
     <p>
       Information is retained for as long as reasonably necessary
@@ -493,50 +496,57 @@
       or storage system can be guaranteed to be completely secure.
     </p>
 
-    <h2>9. Children's Privacy</h2>
+    <h2>10. Children's Privacy</h2>
 
     <p>
-      Playonic is intended for a general audience. We do not knowingly
-      collect personal information directly from children under
-      13 through a dedicated registration system.
+      Playonic is intended for a general audience. We do not
+      knowingly collect personal information directly from
+      children under 13 through a dedicated registration system.
     </p>
 
     <p>
       Third-party games, advertising services, and embedded content
       may have their own data collection practices and age-related
-      requirements.
+      requirements. The processing of children's information,
+      where relevant, must comply with applicable laws and
+      platform policies.
     </p>
 
     <p>
-      If you believe a child has provided personal information to us
-      through our contact channels, please contact us so that we can
-      review the request and take appropriate action where required.
+      If you believe a child has provided personal information
+      to us through our contact channels, please contact us so
+      we can review the request and take appropriate action
+      where required.
     </p>
 
-    <h2>10. Your Privacy Choices and Rights</h2>
+    <h2>11. Your Privacy Choices and Rights</h2>
 
     <p>
-      Depending on your location and applicable law, you may have
-      rights to request access to, correction of, or deletion of
-      certain personal information, or to object to or restrict
+      Depending on your location and applicable law, you may
+      have rights to request access to, correction of, or deletion
+      of certain personal information, or to object to or restrict
       particular processing activities.
     </p>
 
     <p>
-      You can manage browser cookies through your browser settings
-      and review available advertising privacy controls through
-      the relevant providers.
+      You can manage available cookie controls through your browser
+      and review advertising privacy settings through the relevant
+      providers, including
+      <a href="https://adssettings.google.com/"
+         target="_blank" rel="noopener noreferrer">
+        Google Ads Settings
+      </a>.
     </p>
 
     <p>
       To submit a privacy-related request, please visit our
-      <a href="contact.html">Contact page</a>.
+      <a href="/contact.html">Contact page</a>.
       We may need sufficient information to understand and verify
       your request before responding. Requests will be handled
       in accordance with applicable law.
     </p>
 
-    <h2>11. International Data Processing</h2>
+    <h2>12. International Data Processing</h2>
 
     <p>
       Some service providers may process information on servers
@@ -545,7 +555,7 @@
       relevant privacy laws and the providers' policies.
     </p>
 
-    <h2>12. External Websites and Links</h2>
+    <h2>13. External Websites and Links</h2>
 
     <p>
       Playonic may contain links to external websites and services.
@@ -554,15 +564,15 @@
     </p>
 
     <p>
-      Visiting an external website or using a third-party game is
-      subject to that provider's own terms and privacy policy.
+      Visiting an external website or using a third-party game
+      is subject to that provider's own terms and privacy policy.
     </p>
 
-    <h2>13. Changes to This Privacy Policy</h2>
+    <h2>14. Changes to This Privacy Policy</h2>
 
     <p>
-      We may update this Privacy Policy when our website, services,
-      data practices, or legal obligations change.
+      We may update this Privacy Policy when our website,
+      services, data practices, or legal obligations change.
       The updated version will be published on this page with
       a revised "Last Updated" date.
     </p>
@@ -571,13 +581,13 @@
       We encourage visitors to review this page periodically.
     </p>
 
-    <h2>14. Contact Us</h2>
+    <h2>15. Contact Us</h2>
 
     <p>
-      If you have questions, concerns, or requests regarding this
-      Privacy Policy or the handling of information on Playonic,
-      please visit our
-      <a href="contact.html">Contact page</a>.
+      If you have questions, concerns, or requests regarding
+      this Privacy Policy or the handling of information on
+      Playonic, please visit our
+      <a href="/contact.html">Contact page</a>.
     </p>
 
   </main>
