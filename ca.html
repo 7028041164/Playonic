@@ -1,16 +1,14 @@
-<!DOCTYPE html>  
-<html lang="en">  
-<head>  
-  <meta charset="UTF-8" />  
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>  
-  <title>Category</title>  
-  
-  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Category | Playonic</title>
 <link rel="icon" type="image/png" href="/images/searchlogo.png">
 <link rel="apple-touch-icon" href="/images/searchlogo.png">
 
-  
-    <!-- Google tag (gtag.js) -->
+
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-MB39LPJG4J"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -20,857 +18,357 @@
   
   gtag('config', 'G-MB39LPJG4J');
 </script>
-  
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2164789176164171" crossorigin="anonymous"></script>
-  
-  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />  
- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
-  <style>  
-  
-
-
-
-body {
-  margin: 0;
-  background: linear-gradient(135deg, #1e3c72, #1e3c72);
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-}
-
-/* ========== GAME GRID ========== */
-
-.container {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(100px, 100px));
-  justify-content: center;
-  gap: 17px;
-  padding-top: 20px;
-}
-
-/* Mobile: 3 cards */
-
-@media (max-width: 767px) {
-  .container {
-    grid-template-columns: repeat(3, 101px);
-  }
-}
-
-/* Desktop: 7 cards */
-
-@media (min-width: 768px) {
-  .container {
-    grid-template-columns: repeat(7, 110px);
-    grid-auto-flow: row;
-    margin-top: -129px;
-    display: grid;
-    gap: 17px;
-  }
-
-  .game-card:first-child {
-    grid-column-start: 4;
-  }
-}
-
- @media screen and (min-width: 1100px) {
-  .desktop-banner-box {
-    background: white !important;
-    margin-left: 455px !important;
-    width: 227px !important;
-    max-width: 227px !important;
-    box-sizing: border-box;
-    padding-top: 24px !important;
-  }
-  .poki-widget {
-    
-    left: 286px !important;
-    top: 25px !important;
-    
-  }
-}
-/* Landscape */
-
-@media (max-width: 900px) and (orientation: landscape) {
-  .container {
-    grid-template-columns: repeat(auto-fit, 110px);
-    grid-auto-flow: row;
-    margin-top: -129px;
-    height: auto;
-    display: grid;
-    gap: 17px;
-  }
-
-  .game-card:first-child {
-    grid-column-start: 4;
-  }
-}
-
-/* ========== GAME CARDS ========== */
-
-.game-card {
-  grid-column: span 1;
-  grid-row: span 1;
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
-  transition: transform 0.2s ease;
-}
-
-.game-card:hover {
-  transform: scale(1.05);
-}
-
-.game-card img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 16px;
-  display: block;
-}
-
-/* Mobile first card highlight */
-
-@media (max-width: 767px) {
-  .game-card.first-highlight {
-    border-radius: 20px;
-    position: relative;
-    grid-column: span 2;
-    grid-row: span 2;
-  }
-
-  .game-card.first-highlight img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-  }
-}
-
-/* Desktop highlight */
-
-@media (min-width: 768px) {
-  .game-card.desktop-highlight {
-    grid-column: span 2;
-    grid-row: span 2;
-    border-radius: 20px;
-    position: relative;
-    z-index: 1;
-  }
-}
-
-/* ========== FLOATING PLAYONIC WIDGET ========== */
- 
-.poki-widget {
-  position: fixed;
-  top: 22px;
-  left: 15px;
-  background: white;
-  width: 100px;
-  height: 99px;
-  border-radius: 16px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  z-index: 1000;
-  margin-left: 15px;
-  overflow: hidden;
-}
-
-/* Mobile widget position */
-
-@media (max-width: 767px) {
-  .poki-widget {
-    transform: translateX(-2px) translateY(1.1px) scale(1);
-  }
-}
-
-/* Desktop widget position */
-
-@media (min-width: 768px) {
-  .poki-widget {
-    transform: translateX(29px) translateY(3px) scale(1.1);
-  }
-}
-
-/* Landscape widget position */
-
-@media (max-width: 900px) and (orientation: landscape) {
-  .poki-widget {
-    transform: translateX(-10px) translateY(3px) scale(1.1);
-  }
-}
-
-.logo-part img {
-  width: 180px;
-  height: auto;
-  margin-bottom: 5px;
-  margin-left: 10px;
-}
-
-.horizontal-line {
-  width: 80%;
-  height: 1px;
-  background: #ccc;
-  margin: 0 auto 4px auto;
-}
-
-.icon-part {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  gap: 10px;
-  margin-top: 0;
-  margin-bottom: 8px;
-}
-
-.icon-box {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex: 1;
-}
-
-.icon-box i {
-  font-size: 26px;
-  color: #4facfe;
-  cursor: pointer;
-  transition: transform 0.3s;
-}
-
-.icon-box i:hover {
-  transform: scale(1.2);
-}
-
-.vertical-line {
-  width: 1px;
-  height: 30px;
-  background: #ccc;
-}
-
-/* ========== MOBILE WHITE HEADING BOX ========== */
-
-.page-heading-box {
-  margin-left: 150px;
-  margin-top: 3px;
-  background: white;
-  display: flex;
-  padding: 10px 20px;
-  border-radius: 16px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-  height: 80px;
-  width: 180px;
-  align-items: center;
-  justify-content: center;
-}
-
-.page-heading-box p {
-  margin: 0;
-  font-size: 18px;
-  font-weight: bold;
-  color: #333;
-  text-align: center;
-}
-
-.game-title-group {
-  text-align: center;
-}
-
-.game-title-group p {
-  margin: 0;
-  font-size: 18px;
-  font-weight: bold;
-  color: #333;
-}
-
-/* Mobile heading position */
-
-@media screen and (max-width: 767px) {
-  .page-heading-box {
-    margin-left: 145px;
-    margin-top: 24px;
-    background: white;
-    padding: 10px 20px;
-    border-radius: 16px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-    height: 78px;
-    width: 180px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-  }
-
-  .page-heading-box p {
-    margin: 0;
-    font-size: 18px;
-    font-weight: bold;
-    color: #333;
-  }
-}
-
-/* ========== DESKTOP BANNER ========== */
-
-.desktop-banner-box {
-  display: none;
-}
-
-@media screen and (min-width: 768px) {
-  .desktop-banner-box {
-    margin-left: 182px;
-    margin-top: 20px;
-    margin-right: 181px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: white;
-    padding: 27px 4px;
-    border-radius: 20px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    width: calc(100% - 160px);
-    max-width: 227px;
-  }
-
-  .page-heading-box {
-    display: none;
-  }
-
-  .game-banner-left img {
-    width: 80px;
-    height: 80px;
-    border-radius: 14px;
-    object-fit: cover;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
-    margin-left: 4px;
-  }
-
-  .game-banner-center {
-    flex-grow: 1;
-    margin-left: 15px;
-  }
-
-  .game-banner-center h2 {
-    font-size: 20px;
-    color: #1e3c72;
-    margin-left: 20px;
-  }
-
-  .game-banner-center p {
-    margin: 4px 0 0;
-    font-size: 14px;
-    color: #777;
-  }
-
-  .game-banner-right i {
-    font-size: 22px;
-    margin-left: 15px;
-    color: #4facfe;
-    cursor: pointer;
-    transition: transform 0.3s;
-  }
-
-  .game-banner-right i:hover {
-    transform: scale(1.2);
-  }
-}
-
-/* Desktop landscape banner */
-
-@media (max-width: 900px) and (orientation: landscape) {
-  .desktop-banner-box {
-    margin-left: 142px;
-    margin-top: 20px;
-    margin-right: 181px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    background: white;
-    padding: 27px 4px;
-    border-radius: 20px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-    width: calc(100% - 160px);
-    max-width: 226px;
-  }
-}
-
-/* Hide desktop banner on mobile */
-
-@media screen and (max-width: 767px) {
-  .desktop-banner-box {
-    display: none !important;
-  }
-}
-
-@media screen and (max-width: 768px) {
-  .desktop-banner-box {
-    display: none !important;
-  }
-}
-
-/* ========== SEARCH OVERLAY ========== */
-
-.search-overlay {
-  display: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100vh;
-  background: linear-gradient(135deg, #1e3c72, #2a5298);
-  z-index: 2000;
-  overflow-y: auto;
-}
-
-.search-bar {
-  display: flex;
-  align-items: center;
-  padding: 10px 15px;
-  background: white;
-  border-radius: 12px;
-  margin: 20px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
-}
-
-.back-btn {
-  background: white;
-  color: #00bfff;
-  font-size: 20px;
-  padding: 6px;
-  border-radius: 50%;
-  cursor: pointer;
-  margin-right: 10px;
-}
-
-.search-logo {
-  width: 28px;
-  height: 28px;
-  margin-right: 8px;
-  object-fit: contain;
-  display: flex;
-  align-items: center;
-}
-
-.vertical-line-bar {
-  display: block;
-  margin: 0 8px;
-  background: #ccc;
-  width: 1px;
-  height: 25px;
-}
-
-.search-input {
-  flex-grow: 1;
-  min-width: 0;
-  border: none;
-  outline: none;
-  font-size: 16px;
-  color: #333;
-}
-
-.search-icon {
-  margin-left: 10px;
-  font-size: 20px;
-  color: #4facfe;
-}
-
-/* ========== SEARCH SCROLL SECTIONS ========== */
-
-.scroll-container {
-  display: flex;
-  overflow-x: auto;
-  gap: 12px;
-  padding: 8px 4px 16px 4px;
-  -webkit-overflow-scrolling: touch;
-}
-
-.scroll-container::-webkit-scrollbar {
-  height: 8px;
-}
-
-.scroll-container::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.25);
-  border-radius: 4px;
-}
-
-.scroll-container .game-card-inline {
-  flex: 0 0 auto;
-  width: 110px;
-  text-align: center;
-}
-
-.scroll-container img {
-  width: 110px;
-  height: 110px;
-  border-radius: 14px;
-  object-fit: cover;
-  display: block;
-}
-
-h3 {
-  color: #fff;
-}
-
-/* ========== DESCRIPTION SECTION ========== */
-
-.description-section {
-  background: white;
-  border-radius: 20px;
-  padding: 20px;
-  width: 90%;
-  max-width: 830px;
-  margin: 40px auto;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-  padding-top: 0;
-}
-
-.desc-header {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 20px;
-}
-
-.desc-icon {
-  width: 80%;
-  height: 80%;
-  object-fit: cover;
-  border-radius: 7px;
-}
-
-.desc-title-box {
-  display: flex;
-  flex-direction: column;
-}
-
-.desc-title {
-  font-size: 24px;
-  font-weight: bold;
-  margin: 0;
-  color: #222;
-}
-
-.desc-body p {
-  color: #333;
-  margin-bottom: 12px;
-  line-height: 1.6;
-}
-
-.desc-body ul {
-  padding-left: 20px;
-  color: #333;
-  margin-top: 10px;
-}
-
-.desc-body li {
-  margin-bottom: 8px;
-}
-
-#category-breadcrumb {
-  font-size: 16px;
-  color: #000;
-}
-
-#category-breadcrumb i {
-  margin: 0 2px;
-  font-size: 15px;
-  color: #00b5ff;
-}
-
-/* ========== SEARCH RESULTS ========== */
-
-.search-result-card {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  background: #fff;
-  margin-bottom: 14px;
-  padding: 10px;
-  border-radius: 15px;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
-  transition: 0.2s;
-  cursor: pointer;
-}
-
-.search-result-card:hover {
-  transform: scale(1.02);
-}
-
-.search-result-card img {
-  width: 60px;
-  height: 60px;
-  border-radius: 10px;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-
-.search-game-info {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.search-game-info h3 {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 700;
-  color: #0d2240;
-  line-height: 1.2;
-}
-
-.search-game-info .search-developer {
-  margin-top: 4px;
-  font-size: 13px;
-  color: #8d8d8d;
-  font-weight: 500;
-  line-height: 1.2;
-}
-
-.search-game-info p {
-  margin-top: 4px;
-  font-size: 14px;
-  color: #777;
-}
-
-#search-result-card {
-  height: 86vh;
-  overflow-y: auto;
-}
-
-#search-result-card .scroll-container::-webkit-scrollbar {
-  display: none;
-}
-
-#voiceSearchBtn {
-  font-size: 30px;
-  color: #4facfe;
-  cursor: pointer;
-}
-
-/* ========== VOICE SEARCH POPUP ========== */
-
-#voicePopup {
-  position: fixed;
-  inset: 0;
-  display: none;
-  justify-content: center;
-  align-items: center;
-  background: rgba(0, 0, 0, 0.35);
-  z-index: 999999;
-  backdrop-filter: blur(3px);
-}
-
-.voice-box {
-  width: 280px;
-  height: 280px;
-  background: #1b1b1b;
-  border-radius: 28px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  color: white;
-}
-
-.voice-circle {
-  width: 95px;
-  height: 95px;
-  border-radius: 50%;
-  border: 2px solid white;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  animation: pulse 1.5s infinite;
-}
-
-.voice-circle i {
-  font-size: 40px;
-}
-
-@keyframes pulse {
-  0% {
-    transform: scale(1);
-  }
-
-  50% {
-    transform: scale(1.08);
-  }
-
-  100% {
-    transform: scale(1);
-  }
-}
-
-#voiceBtn,
-#voiceSearchBtn.listening {
-  color: #00d66b;
-}
-
-/* ========== FOOTER ========== */
-
-footer {
-  text-align: center;
-  padding: 20px;
-  background: rgba(0, 0, 0, 0.7);
-  color: #ccc;
-  font-size: 0.9em;
-  margin-top: 20px;
-}
- }
-
-
-/* Playonic Advertisement */
-.playonic-ad-container {
-  width: calc(100% - 24px);
-  max-width: 1000px;
-  margin: 24px auto;
-  box-sizing: border-box;
-  clear: both;
-}
-
-.playonic-ad-label {
-  text-align: center;
-  color: #b8c8df;
-  font-size: 10px;
-  letter-spacing: 2px;
-  margin-bottom: 7px;
-}
-
-.playonic-ad-placeholder {
-  width: 100%;
-  min-height: 110px;
-  box-sizing: border-box;
-  padding: 18px;
-  color: white;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 12px;
-  overflow: hidden;
-}
-
-.playonic-ad-placeholder > small {
-  color: #b8c8df;
-  font-size: 10px;
-  text-align: center;
-}
-
-/* Mobile */
-@media (max-width: 480px) {
-  .playonic-ad-container {
-    width: calc(100% - 24px);
-    margin: 18px auto;
-  }
-
-  .playonic-ad-placeholder {
-    min-height: 100px;
-    padding: 13px;
-    border-radius: 11px;
-  }
-
-
-}
-
-  </style>  
-</head>  
-<body>  
-    
-    
- 
-  <!-- Search Overlay -->  
-  <div class="search-overlay" id="searchOverlay">  
-    <div class="search-bar">  
-      <div class="back-btn" id="closeSearch">  
-        <i class="fas fa-arrow-left"></i>  
-      </div>  
-      <img src="images/searchlogo.png" alt="Playonic Logo" class="search-logo">  
-      <div class="vertical-line-bar"></div>  
-      <input type="text" class="search-input" placeholder="Search games...">  
-     <i class="fas fa-microphone-lines" id="voiceSearchBtn"></i>
-    </div>  
-  </div>  
-  <div id="search-result-card"></div>
-  <!-- Floating widget -->  
-  <div class="poki-widget">
-    <div class="logo-part">
-      <img src="images/playonic.webp" alt="Logo">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2164789176164171" crossorigin="anonymous"></script>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #1e3c72, #1e3c72);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* GAME GRID */
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(100px, 100px));
+      justify-content: center;
+      gap: 17px;
+      padding-top: 20px;
+    }
+    @media (max-width: 767px) {
+      .container { grid-template-columns: repeat(3, 101px); }
+    }
+    @media (min-width: 768px) {
+      .container {
+        grid-template-columns: repeat(7, 110px);
+        grid-auto-flow: row;
+        margin-top: -129px;
+        gap: 17px;
+      }
+      .game-card:first-child { grid-column-start: 4; }
+    }
+    @media screen and (min-width: 1100px) {
+      .desktop-banner-box {
+        background: white !important;
+        margin-left: 455px !important;
+        width: 227px !important;
+        max-width: 227px !important;
+        padding-top: 24px !important;
+      }
+      .poki-widget { left: 286px !important; top: 25px !important; }
+    }
+    @media (max-width: 900px) and (orientation: landscape) {
+      .container {
+        grid-template-columns: repeat(auto-fit, 110px);
+        grid-auto-flow: row;
+        margin-top: -129px;
+        height: auto;
+        gap: 17px;
+      }
+      .game-card:first-child { grid-column-start: 4; }
+    }
+
+    .game-card {
+      grid-column: span 1;
+      grid-row: span 1;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,.3);
+      transition: transform .2s ease;
+      cursor: pointer;
+      aspect-ratio: 1 / 1;
+    }
+    .game-card:hover { transform: scale(1.05); }
+    .game-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 16px;
+      display: block;
+    }
+    @media (max-width: 767px) {
+      .game-card.first-highlight {
+        border-radius: 20px;
+        position: relative;
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+      .game-card.first-highlight img { width: 100%; height: 100%; object-fit: cover; }
+    }
+    @media (min-width: 768px) {
+      .game-card.desktop-highlight {
+        grid-column: span 2;
+        grid-row: span 2;
+        border-radius: 20px;
+        position: relative;
+        z-index: 1;
+      }
+    }
+
+    /* CATEGORY CARDS — all categories use the same normal horizontal style */
+    .desktop-category-card { display: none; }
+
+    @media (min-width: 768px) {
+      .desktop-category-card {
+        display: flex;
+        grid-column: span 2;
+        grid-row: span 1;
+        align-items: center;
+        gap: 7px;
+        width: 100%;
+        height: 110px;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 8px;
+        margin: 0;
+        overflow: hidden;
+        text-decoration: none;
+        color: #333;
+        background: #fff;
+        border: 0;
+        border-radius: 16px;
+        box-shadow: 0 4px 10px rgba(0,0,0,.15);
+        transition: transform .2s ease;
+      }
+
+      .desktop-category-card:hover { transform: translateY(-2px); }
+
+      .desktop-category-card img {
+        display: block;
+        flex: 0 0 64px;
+        width: 64px;
+        height: 64px;
+        object-fit: contain;
+        border-radius: 10px;
+        margin: 0;
+      }
+
+      .desktop-category-card span {
+        display: block;
+        min-width: 0;
+        overflow: hidden;
+        text-align: left;
+        font-size: 15px;
+        font-weight: 600;
+        line-height: 1.2;
+        overflow-wrap: anywhere;
+        margin-left: 4px;
+      }
+    }
+
+    /* Keep the mobile game grid unchanged */
+    @media (max-width: 767px) {
+      .desktop-category-card { display: none !important; }
+    }
+
+    /* FLOATING PLAYONIC WIDGET */
+    .poki-widget {
+      position: fixed;
+      top: 22px;
+      left: 15px;
+      background: white;
+      width: 100px;
+      height: 99px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.2);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 1000;
+      margin-left: 15px;
+      overflow: hidden;
+    }
+    @media (max-width: 767px) {
+      .poki-widget { transform: translateX(-2px) translateY(1.1px) scale(1); }
+    }
+    @media (min-width: 768px) {
+      .poki-widget { transform: translateX(29px) translateY(3px) scale(1.1); }
+    }
+    @media (max-width: 900px) and (orientation: landscape) {
+      .poki-widget { transform: translateX(-10px) translateY(3px) scale(1.1); }
+    }
+    .logo-part img { width: 180px; height: auto; margin-bottom: 5px; margin-left: 10px; }
+    .horizontal-line { width: 80%; height: 1px; background: #ccc; margin: 0 auto 4px; }
+    .icon-part {
+      display: flex; justify-content: center; align-items: center;
+      width: 100%; gap: 10px; margin-top: 0; margin-bottom: 8px;
+    }
+    .icon-box { display: flex; justify-content: center; align-items: center; flex: 1; }
+    .icon-box i { font-size: 26px; color: #4facfe; cursor: pointer; transition: transform .3s; }
+    .icon-box i:hover { transform: scale(1.2); }
+    .vertical-line { width: 1px; height: 30px; background: #ccc; }
+
+    /* HEADING */
+    .page-heading-box {
+      margin-left: 150px; margin-top: 3px; background: white; display: flex;
+      padding: 10px 20px; border-radius: 16px; box-shadow: 0 4px 10px rgba(0,0,0,.2);
+      height: 80px; width: 180px; align-items: center; justify-content: center;
+    }
+    .page-heading-box p { margin: 0; font-size: 18px; font-weight: bold; color: #333; text-align: center; }
+    .game-title-group { text-align: center; }
+    .game-title-group p { margin: 0; font-size: 18px; font-weight: bold; color: #333; }
+    @media screen and (max-width: 767px) {
+      .page-heading-box {
+        margin-left: 145px; margin-top: 24px; background: white; padding: 10px 20px;
+        border-radius: 16px; box-shadow: 0 4px 10px rgba(0,0,0,.2); height: 98px;
+        width: 220px; display: flex; flex-direction: column; align-items: center;
+        justify-content: center; text-align: center;
+      }
+      .page-heading-box p { margin: 0; font-size: 18px; font-weight: bold; color: #333; }
+    }
+
+    /* DESKTOP BANNER */
+    .desktop-banner-box { display: none; }
+    @media screen and (min-width: 768px) {
+      .desktop-banner-box {
+        margin-left: 182px; margin-top: 20px; margin-right: 181px; display: flex;
+        align-items: center; justify-content: space-between; background: white;
+        padding: 27px 4px; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,.2);
+        width: calc(100% - 160px); max-width: 227px;
+      }
+      .page-heading-box { display: none; }
+      .game-banner-left img {
+        width: 80px; height: 80px; border-radius: 14px; object-fit: cover;
+        box-shadow: 0 2px 6px rgba(0,0,0,.2); margin-left: 4px;
+      }
+      .game-banner-center { flex-grow: 1; margin-left: 15px; }
+      .game-banner-center h2 { font-size: 20px; color: #1e3c72; margin-left: 20px; }
+      .game-banner-center p { margin: 4px 0 0; font-size: 14px; color: #777; }
+      .game-banner-right i { font-size: 22px; margin-left: 15px; color: #4facfe; cursor: pointer; transition: transform .3s; }
+      .game-banner-right i:hover { transform: scale(1.2); }
+    }
+    @media (max-width: 900px) and (orientation: landscape) {
+      .desktop-banner-box {
+        margin-left: 142px; margin-top: 20px; margin-right: 181px; display: flex;
+        align-items: center; justify-content: space-between; background: white;
+        padding: 27px 4px; border-radius: 20px; box-shadow: 0 4px 12px rgba(0,0,0,.2);
+        width: calc(100% - 160px); max-width: 226px;
+      }
+    }
+    @media screen and (max-width: 768px) { .desktop-banner-box { display: none !important; } }
+
+    /* SEARCH OVERLAY */
+    .search-overlay {
+      display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
+      background: linear-gradient(135deg,#1e3c72,#2a5298); z-index: 2000; overflow-y: auto;
+    }
+    .search-bar {
+      display: flex; align-items: center; padding: 10px 15px; background: white;
+      border-radius: 12px; margin: 20px; box-shadow: 0 2px 10px rgba(0,0,0,.2);
+    }
+    .back-btn { background: white; color: #00bfff; font-size: 20px; padding: 6px; border-radius: 50%; cursor: pointer; margin-right: 10px; }
+    .search-logo { width: 28px; height: 28px; margin-right: 8px; object-fit: contain; display: flex; align-items: center; }
+    .vertical-line-bar { display: block; margin: 0 8px; background: #ccc; width: 1px; height: 25px; }
+    .search-input { flex-grow: 1; min-width: 0; border: none; outline: none; font-size: 16px; color: #333; }
+    .search-icon { margin-left: 10px; font-size: 20px; color: #4facfe; }
+    .scroll-container { display: flex; overflow-x: auto; gap: 12px; padding: 8px 4px 16px; -webkit-overflow-scrolling: touch; }
+    .scroll-container::-webkit-scrollbar { height: 8px; }
+    .scroll-container::-webkit-scrollbar-thumb { background: rgba(255,255,255,.25); border-radius: 4px; }
+    .scroll-container .game-card-inline { flex: 0 0 auto; width: 110px; text-align: center; }
+    .scroll-container img { width: 110px; height: 110px; border-radius: 14px; object-fit: cover; display: block; }
+    h3 { color: #fff; }
+    .description-section {
+      background: white; border-radius: 20px; padding: 20px; width: 90%; max-width: 830px;
+      margin: 40px auto; box-shadow: 0 2px 10px rgba(0,0,0,.15); padding-top: 0;
+    }
+    .desc-header { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+    .desc-icon { width: 80%; height: 80%; object-fit: cover; border-radius: 7px; }
+    .desc-title-box { display: flex; flex-direction: column; }
+    .desc-title { font-size: 24px; font-weight: bold; margin: 0; color: #222; }
+    .desc-body p { color: #333; margin-bottom: 12px; line-height: 1.6; }
+    .desc-body ul { padding-left: 20px; color: #333; margin-top: 10px; }
+    .desc-body li { margin-bottom: 8px; }
+    #category-breadcrumb { font-size: 16px; color: #000; }
+    #category-breadcrumb i { margin: 0 2px; font-size: 15px; color: #00b5ff; }
+    .search-result-card {
+      display: flex; align-items: center; gap: 14px; background: #fff; margin-bottom: 14px;
+      padding: 10px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,.15);
+      transition: .2s; cursor: pointer;
+    }
+    .search-result-card:hover { transform: scale(1.02); }
+    .search-result-card img { width: 60px; height: 60px; border-radius: 10px; object-fit: cover; flex-shrink: 0; }
+    .search-game-info { display: flex; flex-direction: column; justify-content: center; }
+    .search-game-info h3 { margin: 0; font-size: 18px; font-weight: 700; color: #0d2240; line-height: 1.2; }
+    .search-game-info .search-developer { margin-top: 4px; font-size: 13px; color: #8d8d8d; font-weight: 500; line-height: 1.2; }
+    .search-game-info p { margin-top: 4px; font-size: 14px; color: #777; }
+    #search-result-card { height: 86vh; overflow-y: auto; }
+    #search-result-card .scroll-container::-webkit-scrollbar { display: none; }
+    #voiceSearchBtn { font-size: 30px; color: #4facfe; cursor: pointer; }
+    #voicePopup {
+      position: fixed; inset: 0; display: none; justify-content: center; align-items: center;
+      background: rgba(0,0,0,.35); z-index: 999999; backdrop-filter: blur(3px);
+    }
+    .voice-box {
+      width: 280px; height: 280px; background: #1b1b1b; border-radius: 28px;
+      display: flex; flex-direction: column; justify-content: center; align-items: center;
+      text-align: center; color: white;
+    }
+    .voice-circle { width: 95px; height: 95px; border-radius: 50%; border: 2px solid white; display: flex; justify-content: center; align-items: center; animation: pulse 1.5s infinite; }
+    .voice-circle i { font-size: 40px; }
+    @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.08); } 100% { transform: scale(1); } }
+    #voiceBtn, #voiceSearchBtn.listening { color: #00d66b; }
+
+    footer { text-align: center; padding: 20px; background: rgba(0,0,0,.7); color: #ccc; font-size: .9em; margin-top: 20px; }
+    .playonic-ad-container { width: calc(100% - 24px); max-width: 1000px; margin: 24px auto; box-sizing: border-box; clear: both; }
+    .playonic-ad-label { text-align: center; color: #b8c8df; font-size: 10px; letter-spacing: 2px; margin-bottom: 7px; }
+    .playonic-ad-placeholder { width: 100%; min-height: 110px; box-sizing: border-box; padding: 18px; color: white; display: flex; flex-direction: column; justify-content: center; gap: 12px; overflow: hidden; }
+    .playonic-ad-placeholder > small { color: #b8c8df; font-size: 10px; text-align: center; }
+    @media (max-width: 480px) {
+      .playonic-ad-container { width: calc(100% - 24px); margin: 18px auto; }
+      .playonic-ad-placeholder { min-height: 100px; padding: 13px; border-radius: 11px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-bar">
+      <div class="back-btn" id="closeSearch"><i class="fas fa-arrow-left"></i></div>
+      <img src="images/searchlogo.png" alt="Playonic Logo" class="search-logo">
+      <div class="vertical-line-bar"></div>
+      <input type="text" class="search-input" placeholder="Search games...">
+      <i class="fas fa-microphone-lines" id="voiceSearchBtn" aria-label="Voice search"></i>
     </div>
+  </div>
+  <div id="search-result-card"></div>
+
+  <div class="poki-widget">
+    <div class="logo-part"><img src="images/playonic.webp" alt="Playonic Logo"></div>
     <div class="horizontal-line"></div>
     <div class="icon-part">
-      <div class="icon-box">
-       <a href="index.html">
-        <i class="fas fa-home"></i>
-      </div> </a>
+      <div class="icon-box"><a href="index.html" aria-label="Home"><i class="fas fa-home"></i></a></div>
       <div class="vertical-line"></div>
-      <div class="icon-box">
-        <i class="fas fa-search search-icon-widget"></i>
-      </div>
+      <div class="icon-box"><i class="fas fa-search search-icon-widget" aria-label="Search"></i></div>
     </div>
   </div>
-  
-  
-  
-  
-  
- 
-  
-  
-  
-  <!-- Game Cards -->  
 
-  
-  <!-- Desktop-only Info Panel -->
-<div class="desktop-banner-box">
-
-  <div class="game-banner-center">
-    <h2>.</h2>
-  
+  <div class="desktop-banner-box"><div class="game-banner-center"><h2>.</h2></div></div>
+  <div class="wrapper">
+    <div class="page-heading-box"><div class="game-title-group"><p id="pageHeading"></p></div></div>
   </div>
-</div> 
 
+  <div class="container"></div>
 
-  
-<!-- White Box Title Next to Widget -->
-<div class="wrapper">
- <div class="page-heading-box">
-  <div class="game-title-group">
-    <p id="pageHeading"></p>
+  <section class="playonic-ad-container">
+    <div class="playonic-ad-label">ADVERTISEMENT</div>
+    <ins class="adsbygoogle"
+      style="display:block;min-height:90px;text-align:center"
+      data-ad-client="ca-pub-2164789176164171"
+      data-ad-slot="4811467100"
+      data-ad-format="auto"
+      data-full-width-responsive="true"></ins>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </section>
 
-  </div>
-</div>
-</div>
-
-
- 
- <div class="container"></div>
-
- 
- 
-   <!-- Playonic AdsTerra Banner -->
-<section class="playonic-ad-container">
-  <div class="playonic-ad-label">ADVERTISEMENT</div>
- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2164789176164171"
-     crossorigin="anonymous"></script>
-<!-- Fixed -->
-<ins class="adsbygoogle"
-     style="display:inline-block;width:728px;height:90px"
-     data-ad-client="ca-pub-2164789176164171"
-     data-ad-slot="4811467100"></ins>
-<script>
-     (adsbygoogle = window.adsbygoogle || []).push({});
-</script>
-  
-</section>
-<!-- End Playonic AdsTerra Banner -->
-
-
-
-
-  
-<!-- Description Section -->
   <div class="description-section">
     <div class="desc-header">
       <div class="desc-title-box">
@@ -879,1028 +377,431 @@ footer {
         <img id="descIcon" class="desc-icon" src="" alt="">
       </div>
     </div>
-    <div class="desc-body">
-      <p id="descBody"></p>
-      <!-- static content jaise how-to-play, features list yahan aap aaage bhi rakh sakte ho -->
-      <ul id="featureList"></ul>
-    </div>
-  </div>
-  
-  
-  
-  
-  
-  
-  
-  
- 
-   
-
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-  
-
-<!-- 🔁 Swapped Wave + Footer -->
-<div style="position: relative; background: white;">
-  <!-- Wave (Black Now) -->
-  <div style="position: absolute; top: -1px; left: 0; width: 100%; overflow: hidden; line-height: 0;">
-    <svg viewBox="0 0 1200 100" preserveAspectRatio="none" style="display: block; width: 100%; height: 80px;">
-<path d="M0,0 C300,100 900,0 1200,100 L1200,0 L0,0 Z" fill="#000000"></path> <!-- Black wave -->
-    </svg>
+    <div class="desc-body"><p id="descBody"></p><ul id="featureList"></ul></div>
   </div>
 
-  <!-- Footer Content (White Background) -->
-  <footer style="padding: 60px 20px 30px; text-align: center; font-family: 'Segoe UI', sans-serif; background: white;">
-    <div style="margin-bottom: 15px;">
-      <img src="images/playonic.webp" alt="Playonic Logo" style="height: 80px; ">
-      <p style="font-weight: bold; font-size: 18px; margin: 10px 0 0; color: #333;">Let the world play</p>
+  <div style="position:relative;background:white;">
+    <div style="position:absolute;top:-1px;left:0;width:100%;overflow:hidden;line-height:0;">
+      <svg viewBox="0 0 1200 100" preserveAspectRatio="none" style="display:block;width:100%;height:80px;">
+        <path d="M0,0 C300,100 900,0 1200,100 L1200,0 L0,0 Z" fill="#000"></path>
+      </svg>
     </div>
+    <footer style="padding:60px 20px 30px;text-align:center;font-family:'Segoe UI',sans-serif;background:white;">
+      <div style="margin-bottom:15px;">
+        <img src="images/playonic.webp" alt="Playonic Logo" style="height:80px;">
+        <p style="font-weight:bold;font-size:18px;margin:10px 0 0;color:#333;">Let the world play</p>
+      </div>
+      <div style="margin:15px 0;">
+        <a href="About.html" style="margin:0 15px;text-decoration:none;color:#333;font-weight:bold;">About</a>
+        <a href="privacy policy.html" style="margin:0 15px;text-decoration:none;color:#333;font-weight:bold;">Privacy Policy</a>
+        <a href="contact.html" style="margin:0 15px;text-decoration:none;color:#333;font-weight:bold;">Contact</a>
+      </div>
+      <p style="font-size:14px;color:#888;margin-top:20px;">© 2025 Playonic | Created with ❤️ by <b>Aryan</b></p>
+    </footer>
+  </div>
 
-    <!-- Footer Links -->
-       <div style="margin: 15px 0;">
-      <a href="About.html" style="margin: 0 15px; text-decoration: none; color: #333; font-weight: bold;">About</a>
-      <a href="privacy policy.html" style="margin: 0 15px; text-decoration: none; color: #333; font-weight: bold;">Privacy Policy</a>
-      <a href="contact.html" style="margin: 0 15px; text-decoration: none; color: #333; font-weight: bold;">Contact</a>
-    </div>
-
-    <p style="font-size: 14px; color: #888; margin-top: 20px;">
-      © 2025 Playonic | Created with ❤️ by <b>Aryan</b>
-    </p>
-  </footer>
-</div>
-
-
-
- 
- 
-  <!-- JavaScript footer -->
-<script>
+  <script src="games.js"></script>
+  <script>
   (function () {
- 
-const params = new URLSearchParams(window.location.search);
+    "use strict";
+    const params = new URLSearchParams(window.location.search);
+    const pathParts = window.location.pathname.split("/").filter(Boolean);
+    const category = params.get("type") || (pathParts[0] === "c" ? pathParts[1] : null);
 
-const pathParts = window.location.pathname
-  .split("/")
-  .filter(Boolean);
-
-const category =
-  params.get("type") ||
-  (pathParts[0] === "c" ? pathParts[1] : null);
-
-console.log("Category:", category);
-console.log("Path:", window.location.pathname);
-  
-       
-    const searchIconWidget = document.querySelector('.search-icon-widget');
-    const searchOverlay = document.getElementById('searchOverlay');
-    const closeSearch = document.getElementById('closeSearch');
-    const widget = document.querySelector('.poki-widget');
-    const searchInput = document.querySelector('.search-input');
-
-    const resultContainer =
-  document.getElementById('search-result-card');
-
-resultContainer.style.padding = '10px 20px';
-resultContainer.style.color = 'white';
-  if (searchOverlay) searchOverlay.appendChild(resultContainer);
-
+    const searchIconWidget = document.querySelector(".search-icon-widget");
+    const searchOverlay = document.getElementById("searchOverlay");
+    const closeSearch = document.getElementById("closeSearch");
+    const widget = document.querySelector(".poki-widget");
+    const searchInput = document.querySelector(".search-input");
+    const resultContainer = document.getElementById("search-result-card");
+    if (resultContainer) {
+      resultContainer.style.padding = "10px 20px";
+      resultContainer.style.color = "white";
+      if (searchOverlay) searchOverlay.appendChild(resultContainer);
+    }
 
     let allGames = [];
     let popularGames = [];
 
-    // ✅ JSON load
-    fetch("games.json")
-      .then(res => res.json())
-      .then(data => {
-        allGames = data;
-        updatePopularGames(); // first load
-      })
-      .catch(err => console.error("Error loading games.json", err));
-
-    // ✅ Play count save
+    function getStoredArray(key) {
+      try { const value = JSON.parse(localStorage.getItem(key) || "[]"); return Array.isArray(value) ? value : []; }
+      catch (_) { return []; }
+    }
+    function getPlayCounts() {
+      try { return JSON.parse(localStorage.getItem("playCounts") || "{}") || {}; }
+      catch (_) { return {}; }
+    }
+    function updatePopularGames() {
+      const counts = getPlayCounts();
+      popularGames = [...allGames].sort((a,b) => (counts[b.id] || 0) - (counts[a.id] || 0)).slice(0,10);
+    }
     function increasePlayCount(id) {
-      let playCounts = JSON.parse(localStorage.getItem('playCounts') || '{}');
-      playCounts[id] = (playCounts[id] || 0) + 1;
-      localStorage.setItem('playCounts', JSON.stringify(playCounts));
+      const counts = getPlayCounts();
+      counts[id] = (counts[id] || 0) + 1;
+      localStorage.setItem("playCounts", JSON.stringify(counts));
       updatePopularGames();
     }
-
-    // ✅ Recently Played save
     function saveRecentlyPlayed(id) {
-      let game = allGames.find(g => g.id === id);
+      const game = allGames.find(g => String(g.id) === String(id));
       if (!game) return;
-
-      let recent = JSON.parse(localStorage.getItem('recentlyPlayed') || '[]');
-      recent = recent.filter(g => g.id !== id);
-      recent.unshift({ id: game.id, title: game.title, img: game.img });
-      if (recent.length > 50) recent.pop();
-
-      localStorage.setItem('recentlyPlayed', JSON.stringify(recent));
-      localStorage.setItem('selectedGameId', id); // ✅ yahi id view-page ke liye
-      increasePlayCount(id);
+      let recent = getStoredArray("recentlyPlayed").filter(g => String(g.id) !== String(id));
+      recent.unshift({id:game.id,title:game.title,img:game.img});
+      if (recent.length > 50) recent = recent.slice(0,50);
+      localStorage.setItem("recentlyPlayed", JSON.stringify(recent));
+      localStorage.setItem("selectedGameId", game.id);
+      increasePlayCount(game.id);
     }
-
-    // ✅ Popular Games update (Top 10 by playCount)
-    function updatePopularGames() {
-      let playCounts = JSON.parse(localStorage.getItem('playCounts') || '{}');
-      popularGames = [...allGames].sort((a, b) => {
-        let countA = playCounts[a.id] || 0;
-        let countB = playCounts[b.id] || 0;
-        return countB - countA;
-      }).slice(0, 10);
-    }
-
-    // ✅ Render scroll section
     function renderScrollSection(title, items) {
-      if (!resultContainer) return;
-      const wrapper = document.createElement('div');
-      wrapper.innerHTML = `<h3 style="margin:10px 0;">${title}</h3>`;
-      const sc = document.createElement('div');
-      sc.className = 'scroll-container';
+      if (!resultContainer || !items.length) return;
+      const wrapper = document.createElement("div");
+      const heading = document.createElement("h3");
+      heading.style.margin = "10px 0";
+      heading.textContent = title;
+      wrapper.appendChild(heading);
+      const sc = document.createElement("div");
+      sc.className = "scroll-container";
       items.forEach(item => {
-        const card = document.createElement('div');
-        card.className = 'game-card-inline';
-        card.innerHTML = `<img src="${item.img}" alt="${item.title}" style="cursor:pointer;">`;
-
-        card.querySelector("img").addEventListener("click", () => {
+        const card = document.createElement("div");
+        card.className = "game-card-inline";
+        const img = document.createElement("img");
+        img.src = item.img;
+        img.alt = item.title || "Game";
+        img.style.cursor = "pointer";
+        img.addEventListener("click", () => {
           saveRecentlyPlayed(item.id);
           window.location.href = "view-page.html";
         });
-
+        card.appendChild(img);
         sc.appendChild(card);
       });
       wrapper.appendChild(sc);
       resultContainer.appendChild(wrapper);
     }
-
-    // ✅ Show default sections
     function showDefaultSections() {
       if (!resultContainer) return;
-      resultContainer.innerHTML = '';
-      const recent = JSON.parse(localStorage.getItem('recentlyPlayed') || '[]');
-      if (recent.length) renderScrollSection('Recently Playing', recent);
-      if (popularGames.length) renderScrollSection('Popular Games', popularGames);
+      resultContainer.innerHTML = "";
+      renderScrollSection("Recently Playing", getStoredArray("recentlyPlayed"));
+      updatePopularGames();
+      renderScrollSection("Popular Games", popularGames);
     }
 
-    // ✅ Search Overlay open
-    if (searchIconWidget) {
-      searchIconWidget.addEventListener('click', () => {
-        if (!searchOverlay || !widget) return;
-        searchOverlay.style.display = 'block';
-        widget.style.display = 'none';
-        setTimeout(() => searchInput && searchInput.focus(), 250);
-        showDefaultSections();
-      });
-    }
+    fetch("games.json").then(r => {
+      if (!r.ok) throw new Error("games.json could not be loaded");
+      return r.json();
+    }).then(data => {
+      allGames = Array.isArray(data) ? data : [];
+      updatePopularGames();
+    }).catch(err => console.error(err));
 
-    // ✅ Search Overlay close
-    if (closeSearch) {
-      closeSearch.addEventListener('click', () => {
-        if (!searchOverlay || !widget || !resultContainer) return;
-        searchOverlay.style.display = 'none';
-        widget.style.display = 'flex';
-        if (searchInput) searchInput.value = '';
-        resultContainer.innerHTML = '';
-      });
-    }
-
-    // ✅ Search system
-    if (searchInput) {
-      searchInput.addEventListener('input', () => {
-        if (!resultContainer) return;
-        const query = (searchInput.value || '').trim().toLowerCase();
-        resultContainer.innerHTML = '';
-
-        if (query === '') {
-          showDefaultSections();
-          return;
-        }
-
-        const matched = allGames.filter(g =>
-          (g.title && g.title.toLowerCase().includes(query)) ||
-          (g.description && g.description.toLowerCase().includes(query)) ||
-          (g.tags && g.tags.some(tag => tag.toLowerCase().includes(query)))
-        );
-
-        if (matched.length) {
-          const wrapper = document.createElement('div');
-          wrapper.className = 'scroll-container';
-          matched.forEach(game => {
-            const card = document.createElement('div');
-            card.className = 'game-card-inline';
-            card.innerHTML = `<img src="${game.img}" alt="${game.title}" style="cursor:pointer;">`;
-
-            card.querySelector("img").addEventListener("click", () => {
-              saveRecentlyPlayed(game.id);
-              window.location.href = "view-page.html";
-            });
-
-            wrapper.appendChild(card);
-          });
-          resultContainer.appendChild(wrapper);
-        } else {
-          resultContainer.innerHTML = `<p style="margin-top:10px;color:white">No games found</p>`;
-        }
-      });
-    }
-
-    // ✅ Home page ke games ko bhi save karo
-    document.querySelectorAll('.game-card a').forEach(link => {
-      link.addEventListener('click', (e) => {
-        const img = link.querySelector('img');
-        if (!img) return;
-        const game = allGames.find(g => g.img === img.getAttribute("src"));
-        if (game) {
+    if (searchIconWidget) searchIconWidget.addEventListener("click", () => {
+      if (!searchOverlay || !widget) return;
+      searchOverlay.style.display = "block";
+      widget.style.display = "none";
+      setTimeout(() => searchInput && searchInput.focus(), 250);
+      showDefaultSections();
+    });
+    if (closeSearch) closeSearch.addEventListener("click", () => {
+      if (searchOverlay) searchOverlay.style.display = "none";
+      if (widget) widget.style.display = "flex";
+      if (searchInput) searchInput.value = "";
+      if (resultContainer) resultContainer.innerHTML = "";
+    });
+    if (searchInput) searchInput.addEventListener("input", () => {
+      if (!resultContainer) return;
+      const query = (searchInput.value || "").trim().toLowerCase();
+      resultContainer.innerHTML = "";
+      if (!query) { showDefaultSections(); return; }
+      const matched = allGames.filter(g =>
+        (g.title && g.title.toLowerCase().includes(query)) ||
+        (g.description && g.description.toLowerCase().includes(query)) ||
+        (Array.isArray(g.tags) && g.tags.some(tag => String(tag).toLowerCase().includes(query)))
+      );
+      if (!matched.length) {
+        const p = document.createElement("p");
+        p.style.marginTop = "10px";
+        p.style.color = "white";
+        p.textContent = "No games found";
+        resultContainer.appendChild(p);
+        return;
+      }
+      const wrapper = document.createElement("div");
+      wrapper.className = "scroll-container";
+      matched.forEach(game => {
+        const card = document.createElement("div");
+        card.className = "game-card-inline";
+        const img = document.createElement("img");
+        img.src = game.img;
+        img.alt = game.title || "Game";
+        img.style.cursor = "pointer";
+        img.addEventListener("click", () => {
           saveRecentlyPlayed(game.id);
-        }
+          window.location.href = "view-page.html";
+        });
+        card.appendChild(img);
+        wrapper.appendChild(card);
       });
+      resultContainer.appendChild(wrapper);
     });
 
-  })();
-</script>
-  
-  
-
-
-
- 
-  
- 
-
- <script src="games.js"></script>
- 
- 
-
-<!----category.json loading system----->
- <script>
-(function () {
-
-  const params = new URLSearchParams(window.location.search);
-  const category = params.get("type");
-
-  console.log("Category:", category);
-
-  let allGames = [];
-  let popularGames = [];
-
-  Promise.all([
-    fetch("games.json").then(res => res.json()),
-    fetch("category.json").then(res => res.json())
-  ])
-  .then(([gamesData, categoryData]) => {
-
-    // ✅ CATEGORY INFO (OBJECT TYPE)
-    const info = categoryData[category];
-
-    if (!info) {
-      console.error("Category not found");
-      return;
-    }
-
-    // ✅ TEXT UPDATE
-    document.getElementById("pageHeading").textContent = info.title;
-    document.getElementById("descTitle").textContent = info.title;
-    document.getElementById("descBody").innerHTML = info.description;
-
-    const descIcon = document.getElementById("descIcon");
-    if (descIcon) descIcon.src = info.icon;
-
-    // ✅ DESKTOP BANNER (SAFE METHOD)// ✅ TAGS / BREADCRUMB FIX
-// ✅ TAGS / BREADCRUMB FIX
-if (info.tags && Array.isArray(info.tags)) {
-  document.getElementById("category-breadcrumb").innerHTML =
-    `Playonic <i class="fa-solid fa-chevron-right"></i> ` +
-    info.tags.join(' <i class="fa-solid fa-chevron-right"></i> ');
-}
-    const bannerImg = document.querySelector('.desktop-banner-box .game-banner-left img');
-    const bannerTitle = document.querySelector('.desktop-banner-box .game-banner-center h2');
-
-    if (bannerImg) bannerImg.src = info.icon;
-    if (bannerTitle) bannerTitle.textContent = info.title;
-    
-
-    // ✅ FILTER GAMES
-    allGames = gamesData.filter(game => {
-      if (Array.isArray(game.category)) {
-        return game.category.includes(category);
-      } else {
-        return game.category === category;
-      }
-    });
-
-    // ✅ RENDER GAMES
-    // ✅ RENDER GAMES WITH HIGHLIGHT LOGIC
-const container = document.querySelector(".container");
-container.innerHTML = "";
-
-allGames.forEach((game, index) => {
-  const card = document.createElement("div");
-  card.className = "game-card";
-
-  // 📱 Mobile: First card highlight
-  if (index === 0) {
-    card.classList.add("first-highlight");
-  }
-
-  // 💻 Desktop: Highlight
-  // 2nd row first 3 cards → index 7, 8, 9
-  // 3rd row first 2 cards → index 14, 15
-  if ([4,5,6,9,10].includes(index)) {
-    card.classList.add("desktop-highlight");
-  }
- 
-  card.innerHTML = `
- <img src="${game.img}" alt="${game.title}">
-  `;
-
-card.addEventListener("click", () => {
-  
-  localStorage.setItem("selectedGameId", game.id);
-  
-  if (typeof gtag === "function") {
-    gtag('event', 'game_click', {
-      game_name: game.title,
-      game_id: game.id,
-      category: category,
-      event_callback: function() {
-        window.location.href = "view-page.html"; // ✅ FIXED
-      }
-    });
-  } else {
-    window.location.href = "view-page.html";
-  }
-  
-});
-
-  container.appendChild(card);
-});
-
-
-    // ✅ POPULAR UPDATE
-    updatePopularGames();
-
-  })
-  .catch(err => {
-    console.error("❌ Error loading data:", err);
-  });
-
-  // =========================
-  // 🔥 EXTRA FUNCTIONS SAME
-  // =========================
-
-  function increasePlayCount(id) {
-    let playCounts = JSON.parse(localStorage.getItem('playCounts') || '{}');
-    playCounts[id] = (playCounts[id] || 0) + 1;
-    localStorage.setItem('playCounts', JSON.stringify(playCounts));
-    updatePopularGames();
-  }
-
-  function saveRecentlyPlayed(id) {
-    let game = allGames.find(g => g.id === id);
-    if (!game) return;
-
-    let recent = JSON.parse(localStorage.getItem('recentlyPlayed') || '[]');
-    recent = recent.filter(g => g.id !== id);
-    recent.unshift({ id: game.id, title: game.title, img: game.img });
-
-    if (recent.length > 50) recent.pop();
-
-    localStorage.setItem('recentlyPlayed', JSON.stringify(recent));
-    localStorage.setItem('selectedGameId', id);
-
-    increasePlayCount(id);
-  }
-
-  function updatePopularGames() {
-    let playCounts = JSON.parse(localStorage.getItem('playCounts') || '{}');
-
-    popularGames = [...allGames]
-      .sort((a, b) => (playCounts[b.id] || 0) - (playCounts[a.id] || 0))
-      .slice(0, 10);
-  }
-
-})();
-</script>
-
-<!--- Description link loading system--->
-<script>
-  document.addEventListener("click", function(e) {
-    const link = e.target.closest("a[data-id]");
-    
-    if (link) {
+    document.addEventListener("click", function(e) {
+      const link = e.target.closest("a[data-id]");
+      if (!link) return;
       e.preventDefault();
-      
       const id = link.getAttribute("data-id");
-      
-      console.log("Clicked ID:", id);
-      
       localStorage.setItem("selectedGameId", id);
-      
       window.location.href = "view-page.html";
-    }
-  });
-</script>
+    });
 
+    window.addEventListener("pageshow", function() {
+      if (searchOverlay) searchOverlay.style.display = "none";
+      if (widget) widget.style.display = "flex";
+      if (searchInput) searchInput.value = "";
+      if (resultContainer) resultContainer.innerHTML = "";
+      document.body.style.overflow = "auto";
+    });
 
+    /* Category information, games and desktop-only category suggestions */
+    const container = document.querySelector(".container");
+    Promise.all([
+      fetch("games.json").then(r => { if (!r.ok) throw new Error("games.json failed"); return r.json(); }),
+      fetch("category.json").then(r => { if (!r.ok) throw new Error("category.json failed"); return r.json(); })
+    ]).then(([gamesData, categoryData]) => {
+      if (!category) {
+        document.getElementById("pageHeading").textContent = "Games";
+        document.getElementById("descTitle").textContent = "Games";
+        document.getElementById("descBody").textContent = "Explore games on Playonic.";
+        return;
+      }
+      const info = categoryData[category];
+      if (!info) {
+        document.getElementById("pageHeading").textContent = "Category not found";
+        document.getElementById("descTitle").textContent = "Category not found";
+        document.getElementById("descBody").textContent = "This category could not be found.";
+        console.error("Category not found:", category);
+        return;
+      }
+
+      document.getElementById("pageHeading").textContent = info.title || category;
+      document.getElementById("descTitle").textContent = info.title || category;
+      document.getElementById("descBody").innerHTML = info.description || "";
+      const descIcon = document.getElementById("descIcon");
+      if (descIcon) { descIcon.src = info.icon || ""; descIcon.alt = info.title || category; }
+      const tags = Array.isArray(info.tags) ? info.tags : [info.title || category];
+      document.getElementById("category-breadcrumb").innerHTML =
+        "Playonic <i class=\"fa-solid fa-chevron-right\"></i> " +
+        tags.map(tag => String(tag).replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]))).join(" <i class=\"fa-solid fa-chevron-right\"></i> ");
+      const bannerTitle = document.querySelector(".desktop-banner-box .game-banner-center h2");
+      if (bannerTitle) bannerTitle.textContent = info.title || category;
+
+      allGames = gamesData.filter(game =>
+        Array.isArray(game.category) ? game.category.includes(category) : game.category === category
+      );
+      updatePopularGames();
+      container.innerHTML = "";
+
+      allGames.forEach((game, index) => {
+        const card = document.createElement("div");
+        card.className = "game-card";
+        if (index === 0) card.classList.add("first-highlight");
+        if ([4,5,6,9,10].includes(index)) card.classList.add("desktop-highlight");
+        const img = document.createElement("img");
+        img.src = game.img;
+        img.alt = game.title || "Game";
+        img.loading = "lazy";
+        card.appendChild(img);
+        card.addEventListener("click", () => {
+          localStorage.setItem("selectedGameId", game.id);
+          if (typeof gtag === "function") {
+            gtag("event", "game_click", {
+              game_name: game.title,
+              game_id: game.id,
+              category: category,
+              event_callback: function(){ window.location.href = "view-page.html"; }
+            });
+            setTimeout(() => { if (window.location.href.indexOf("view-page.html") === -1) window.location.href = "view-page.html"; }, 800);
+          } else {
+            window.location.href = "view-page.html";
+          }
+        });
+        container.appendChild(card);
+      });
+
+         /* Dynamic related category cards — desktop only */
+      
+      const currentCategoryInfo = categoryData[category] || {};
+      const relatedSlugs = [];
+      
+      // Current category ki description se related links nikalo
+      if (currentCategoryInfo.description) {
+        const parser = new DOMParser();
+        const doc = parser.parseFromString(
+          currentCategoryInfo.description,
+          "text/html"
+        );
+        
+        doc.querySelectorAll("a[href]").forEach(link => {
+          try {
+            const url = new URL(
+              link.getAttribute("href"),
+              location.href
+            );
+            
+            const relatedSlug =
+              url.searchParams.get("type") ||
+              url.pathname.match(/\/c\/([^/]+)/)?.[1];
+            
+            if (
+              relatedSlug &&
+              relatedSlug !== category &&
+              categoryData[relatedSlug] &&
+              !relatedSlugs.includes(relatedSlug)
+            ) {
+              relatedSlugs.push(relatedSlug);
+            }
+          } catch (error) {
+            console.warn("Related category link error:", error);
+          }
+        });
+      }
+      
+      // Related categories pehle, phir doosri categories
+      const suggestionSlugs = [
+        ...relatedSlugs,
+        ...Object.keys(categoryData).filter(
+          slug =>
+          slug !== category &&
+          !relatedSlugs.includes(slug)
+        )
+      ];
+      
+      const otherCategories = suggestionSlugs
+        .map(slug => [slug, categoryData[slug]])
+        .filter(([slug, info]) =>
+          info &&
+          info.title &&
+          info.icon &&
+          slug !== category
+        )
+        .slice(0, 6);
+      
+      // Existing layout ki positions same rakho
+      const insertPositions = [11, 12, 13, 13];
+      
+      const insertions = otherCategories.map(
+        ([slug, categoryInfo], index) => {
+          const categoryCard = document.createElement("a");
+          
+          categoryCard.className = "desktop-category-card";
+          categoryCard.href =
+            "ca.html?type=" + encodeURIComponent(slug);
+          
+          categoryCard.setAttribute(
+            "aria-label",
+            categoryInfo.title
+          );
+          
+          const image = document.createElement("img");
+          image.src = categoryInfo.icon;
+          image.alt = "";
+          image.loading = "lazy";
+          
+          const label = document.createElement("span");
+          label.textContent = categoryInfo.title;
+          
+          categoryCard.append(image, label);
+          
+          return {
+            card: categoryCard,
+            position: insertPositions[index]
+          };
+        }
+      );
+      
+      // Positions ko preserve karne ke liye reverse order mein insert karo
+      insertions
+        .sort((a, b) => b.position - a.position)
+        .forEach(({ card, position }) => {
+          const children = container.children;
+          
+          if (position < children.length) {
+            container.insertBefore(card, children[position]);
+          } else {
+            container.appendChild(card);
+          }
+        });
+      
+      }).catch(err => console.error("Category loading error:", err));
+      })();
+  </script>
 
   <script>
-/* =========================
-   🎤 PLAYONIC SMART AI SEARCH
-========================= */
+  /* Smart voice search. API key deliberately removed from public HTML.
+     A private API key must never be embedded in browser-side JavaScript. */
+  const voiceBtn = document.getElementById("voiceSearchBtn");
+  const voicePopup = document.getElementById("voicePopup");
+  const voiceText = document.getElementById("voiceText");
 
-const API_KEY =
-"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";
-
-const voiceBtn =
-document.getElementById("voiceSearchBtn");
-
-/* =========================
-   🎤 VOICE SYSTEM
-========================= */
-
-if ('webkitSpeechRecognition' in window) {  
-  
-  const recognition =  
-    new webkitSpeechRecognition();  
-  
-  recognition.lang = "en-IN";  
-  
-  recognition.continuous = false;  
-  
-  recognition.interimResults = false;  
-  
-  voiceBtn.addEventListener("click", () => {  
-  
-    console.log("🎤 Listening...");  
-  
-    recognition.start();  
-  
-    voiceBtn.classList.add("listening");  
-  
-  });  
-  
-  recognition.onresult = async function(event) {  
-  
-    const transcript =  
-      event.results[0][0].transcript;  
-  
-    console.log("🎤 USER:", transcript);  
-  
-    await smartSearch(transcript);  
-  
-  };  
-  
-  recognition.onend = function() {  
-  
-  console.log("🛑 Listening End");  
-  
-  // 🔥 REMOVE GREEN EFFECT  
-  voiceBtn.classList.remove(  
-    "listening"  
-  );  
-  
-  // 🔥 CLOSE POPUP  
-  const popup =  
-    document.getElementById(  
-      "voicePopup"  
-    );  
-  
-  if (popup) {  
-  
-    popup.style.display =  
-      "none";  
-  
-  }  
-  
-};  
-recognition.onerror = function() {  
-    
-  voiceBtn.classList.remove(  
-    "listening"  
-  );  
-    
-  const popup =  
-    document.getElementById(  
-      "voicePopup"  
-    );  
-    
-  if (popup) {  
-      
-    popup.style.display =  
-      "none";  
-      
-  }  
-    
-};  
-  
-}  
-  
-
-/* =========================
-   🧠 SMART SEARCH
-========================= */
-
-async function smartSearch(userText) {
-
-  try {
-
-    // 🔥 OPEN SEARCH OVERLAY
-    document
-      .querySelector(".search-icon-widget")
-      .click();
-
-    await wait(300);
-
-    const searchInput =
-      document.querySelector(".search-input");
-
-    /* =========================
-       🔥 STEP 1
-       EXTRACT MAIN WORD
-    ========================== */
-
-    let cleanWord =
-      userText
-      .toLowerCase()
-      .replace(/games|game/g, "")
-      .trim();
-
-    console.log(
-  "🎯 MAIN WORD:",
-  cleanWord
-);
-
-/* =========================
-   🧠 HINGLISH UNDERSTANDING
-========================= */
-
-const meaningMap = {
-  
-  // 🎯 ARCHERY
-  "dhanush": "archery",
-  "teer": "archery",
-  "bow": "archery",
-  
-  // 🚗 CAR
-  "gaadi": "car",
-  "car": "car",
-  "driving": "driving",
-  "bike": "bike",
-  
-  // 🧠 BRAIN
-  "brain": "brain",
-  "dimag": "brain",
-  "paheli": "puzzle",
-  
-  // 🚆 TRAIN
-  "train": "train",
-  "rail": "train",
-  
-  // 🔫 SHOOTING
-  "gun": "gun",
-  "bandook": "gun",
-  
-  // 👻 HORROR
-  "darawna": "horror",
-  "bhoot": "horror"
-  
-};
-
-/* 🔥 FIND REAL MEANING */
-
-Object.keys(meaningMap)
-  .forEach(word => {
-    
-    if (
-      cleanWord.includes(word)
-    ) {
-      
-      cleanWord =
-        meaningMap[word];
-      
+  async function smartSearch(userText) {
+    const searchIcon = document.querySelector(".search-icon-widget");
+    if (searchIcon) searchIcon.click();
+    await new Promise(resolve => setTimeout(resolve, 250));
+    const input = document.querySelector(".search-input");
+    if (!input) return;
+    let keyword = String(userText || "").toLowerCase().replace(/\b(games|game)\b/g, "").trim();
+    const meaningMap = {
+      dhanush:"archery", teer:"archery", bow:"archery",
+      gaadi:"car", driving:"driving", bike:"bike",
+      brain:"brain", dimag:"brain", paheli:"puzzle",
+      train:"train", rail:"train", gun:"gun", bandook:"gun",
+      darawna:"horror", bhoot:"horror"
+    };
+    for (const [word, meaning] of Object.entries(meaningMap)) {
+      if (keyword.includes(word)) { keyword = meaning; break; }
     }
-    
-  });
-
-console.log(
-  "🧠 MEANING:",
-  cleanWord
-);
-
-    // 🔥 SEARCH ORIGINAL WORD
-    searchInput.value = cleanWord;
-
-    searchInput.dispatchEvent(
-      new Event("input", {
-        bubbles: true
-      })
-    );
-
-    await wait(500);
-
-    // 🔥 CHECK RESULTS
-    let results =
-document.querySelectorAll(
-  ".search-result-card"
-);
-
-    console.log(
-      "📦 RESULTS:",
-      results.length
-    );
-
-    // ✅ ENOUGH RESULTS
-    if (results.length >= 1) {
-
-      console.log(
-        "✅ Enough Results Found"
-      );
-
-      return;
-
-    }
-
-    console.log(
-      "⚡ Few Results → AI Related Keyword"
-    );
-
-  
-
-
-   /* =========================
-       🤖 AI RELATED SEARCH
-    ========================== */
-
-    const response = await fetch(
-      "https://openrouter.ai/api/v1/chat/completions",
-      {
-        method: "POST",
-
-        headers: {
-
-          "Authorization":
-            `Bearer ${API_KEY}`,
-
-          "Content-Type":
-            "application/json"
-
-        },
-
-        body: JSON.stringify({
-
-          model:
-            "openai/gpt-3.5-turbo",
-
-          messages: [
-
-            {
-              role: "system",
-
-              content:
-`
-Convert game category
-into ONE better related keyword.
-
-Examples:
-
-brain -> puzzle
-car -> racing
-gun -> shooting
-bike -> racing
-train -> driving
-horror -> horror
-
-Return ONLY ONE keyword.
-`
-            },
-
-            {
-              role: "user",
-              content: cleanWord
-            }
-
-          ],
-
-          max_tokens: 10,
-          temperature: 0.2
-
-        })
-
-      }
-    );
-
-    const data =
-      await response.json();
-
-    console.log(
-      "🤖 AI RESPONSE:",
-      data
-    );
-
-    if (!data.choices) {
-
-      return;
-
-    }
-
-    // 🔥 AI KEYWORD
-    let keyword =
-      data.choices[0]
-      .message.content
-      .toLowerCase()
-      .trim();
-
-    console.log(
-      "🎯 AI KEYWORD:",
-      keyword
-    );
-
-    // 🔥 FINAL SEARCH
-    searchInput.value = keyword;
-
-    searchInput.dispatchEvent(
-      new Event("input", {
-        bubbles: true
-      })
-    );
-
-  } catch (err) {
-
-    console.log(
-      "❌ ERROR:",
-      err
-    );
-
+    input.value = keyword;
+    input.dispatchEvent(new Event("input", {bubbles:true}));
   }
 
-}
-/* =========================
-   ⏳ WAIT FUNCTION
-========================= */
-
-function wait(ms) {
-
-  return new Promise(resolve =>
-    setTimeout(resolve, ms)
-  );
-
-}
-</script>
-
-
-<!-- 🎤 VOICE POPUP -->
-
-<div id="voicePopup">
-
-  <div class="voice-box">
-
-    <div class="voice-circle">
-      <i class="fas fa-microphone"></i>
-    </div>
-
-    <h2>Listening...</h2>
-
-    <p id="voiceText">
-      Speak game name
-    </p>
-
-  </div>
-
-</div>
-
-
- <script>
-
-/* =========================
-   🎤 PLAYONIC FINAL VOICE SEARCH
-========================= */
-
-
-const voicePopup =
-document.getElementById(
-  "voicePopup"
-);
-
-const voiceText =
-document.getElementById(
-  "voiceText"
-);
-
-if (
-  'webkitSpeechRecognition'
-  in window
-) {
-
-  const recognition =
-    new webkitSpeechRecognition();
-
-  recognition.lang = "en-IN";
-
-  recognition.continuous = false;
-
-  recognition.interimResults = true;
-
-  let isListening = false;
-
-  /* =========================
-     🎤 BUTTON CLICK
-  ========================== */
-
-   voiceBtn.addEventListener(
-    "click",
-    () => {
-
-      // already listening
-      if (isListening)
-        return;
-
-      isListening = true;
-
-      // GREEN EFFECT
-      voiceBtn.classList.add(
-        "listening"
-      );
-
-      // OPEN POPUP
-      voicePopup.style.display =
-        "flex";
-
-      // TEXT
-      voiceText.innerText =
-        "🎤 Speak Game...";
-
-      try {
-
-        // DIRECT START
-        recognition.start();
-
-        console.log(
-          "🎤 Listening Started"
-        );
-
-      } catch(err) {
-
-        console.log(err);
-
-        stopVoiceUI();
-
-      }
-
-    }
-  );
-
-     
-
-  /* =========================
-     🎤 LIVE RESULT
-  ========================== */
-
-  recognition.onresult =
-    function(event) {
-
+  if (voiceBtn && ("webkitSpeechRecognition" in window || "SpeechRecognition" in window)) {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    const recognition = new SpeechRecognition();
+    recognition.lang = "en-IN";
+    recognition.continuous = false;
+    recognition.interimResults = true;
+    let listening = false;
+    voiceBtn.addEventListener("click", () => {
+      if (listening) return;
+      listening = true;
+      voiceBtn.classList.add("listening");
+      if (voicePopup) voicePopup.style.display = "flex";
+      if (voiceText) voiceText.textContent = "🎤 Speak game name...";
+      try { recognition.start(); } catch (err) { stopVoiceUI(); }
+    });
+    recognition.onresult = event => {
       let transcript = "";
-
-      for (
-        let i = event.resultIndex;
-        i < event.results.length;
-        i++
-      ) {
-
-        transcript +=
-          event.results[i][0]
-          .transcript;
-
-      }
-
-      voiceText.innerText =
-        transcript;
-
-      console.log(
-        "🎤 USER:",
-        transcript
-      );
-
-      // FINAL RESULT
-      if (
-        event.results[0].isFinal
-      ) {
-
-        smartSearch(
-          transcript
-        );
-
-      }
-
+      for (let i = event.resultIndex; i < event.results.length; i++) transcript += event.results[i][0].transcript;
+      if (voiceText) voiceText.textContent = transcript || "Listening...";
+      const last = event.results[event.results.length - 1];
+      if (last && last.isFinal) smartSearch(transcript);
     };
-
-  /* =========================
-     🎤 ERROR
-  ========================== */
-
-  recognition.onerror =
-    function(event) {
-
-      console.log(
-        "❌ Voice Error:",
-        event.error
-      );
-
-      stopVoiceUI();
-
-    };
-
-  /* =========================
-     🎤 END
-  ========================== */
-
-  recognition.onend =
-    function() {
-
-      console.log(
-        "🛑 Listening End"
-      );
-
-      stopVoiceUI();
-
-    };
-
-  /* =========================
-     🔥 STOP UI
-  ========================== */
-
-  function stopVoiceUI() {
-
-    isListening = false;
-
-    // REMOVE GREEN
-    voiceBtn.classList.remove(
-      "listening"
-    );
-
-    // CLOSE POPUP
-    voicePopup.style.display =
-      "none";
-
+    recognition.onerror = stopVoiceUI;
+    recognition.onend = stopVoiceUI;
+    function stopVoiceUI() {
+      listening = false;
+      voiceBtn.classList.remove("listening");
+      if (voicePopup) voicePopup.style.display = "none";
+    }
+  } else if (voiceBtn) {
+    voiceBtn.addEventListener("click", () => alert("Voice search is not supported by this browser. Try Chrome."));
   }
+  </script>
 
-}
-
-</script>
-
-
-<script>
-/* =========================
-   🔥 FIX SEARCH OVERLAY BACK ISSUE
-========================= */
-
-window.addEventListener("pageshow", function () {
-
-  const searchOverlay =
-    document.getElementById("searchOverlay");
-
-  const widget =
-    document.querySelector(".poki-widget");
-
-  const searchInput =
-    document.querySelector(".search-input");
-
-  const resultContainer =
-    document.getElementById("search-result-card");
-
-  // ✅ Force close overlay
-  if (searchOverlay) {
-    searchOverlay.style.display = "none";
-  }
-
-  // ✅ Show floating widget again
-  if (widget) {
-    widget.style.display = "flex";
-  }
-
-  // ✅ Clear input
-  if (searchInput) {
-    searchInput.value = "";
-  }
-
-  // ✅ Clear old results
-  if (resultContainer) {
-    resultContainer.innerHTML = "";
-  }
-
-  // ✅ Restore body scroll
-  document.body.style.overflow = "auto";
-
-});
-</script>
-
-</body>  
-</html>  
-  
+  <div id="voicePopup">
+    <div class="voice-box">
+      <div class="voice-circle"><i class="fas fa-microphone"></i></div>
+      <h2>Listening...</h2>
+      <p id="voiceText">Speak game name</p>
+    </div>
+  </div>
+</body>
+</html>
