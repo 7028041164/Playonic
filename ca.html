@@ -626,112 +626,91 @@
         container.appendChild(card);
       });
 
-         /* Dynamic related category cards — desktop only */
-      
-      const currentCategoryInfo = categoryData[category] || {};
-      const relatedSlugs = [];
-      
-      // Current category ki description se related links nikalo
-      if (currentCategoryInfo.description) {
-        const parser = new DOMParser();
-        const doc = parser.parseFromString(
-          currentCategoryInfo.description,
-          "text/html"
-        );
-        
-        doc.querySelectorAll("a[href]").forEach(link => {
-          try {
-            const url = new URL(
-              link.getAttribute("href"),
-              location.href
-            );
-            
-            const relatedSlug =
-              url.searchParams.get("type") ||
-              url.pathname.match(/\/c\/([^/]+)/)?.[1];
-            
-            if (
-              relatedSlug &&
-              relatedSlug !== category &&
-              categoryData[relatedSlug] &&
-              !relatedSlugs.includes(relatedSlug)
-            ) {
-              relatedSlugs.push(relatedSlug);
-            }
-          } catch (error) {
-            console.warn("Related category link error:", error);
-          }
-        });
-      }
-      
-      // Related categories pehle, phir doosri categories
-      const suggestionSlugs = [
-        ...relatedSlugs,
-        ...Object.keys(categoryData).filter(
-          slug =>
-          slug !== category &&
-          !relatedSlugs.includes(slug)
-        )
-      ];
-      
-      const otherCategories = suggestionSlugs
-        .map(slug => [slug, categoryData[slug]])
-        .filter(([slug, info]) =>
-          info &&
-          info.title &&
-          info.icon &&
-          slug !== category
-        )
-        .slice(0, 6);
-      
-      // Existing layout ki positions same rakho
-      const insertPositions = [11, 12, 13, 13];
-      
-      const insertions = otherCategories.map(
-        ([slug, categoryInfo], index) => {
-          const categoryCard = document.createElement("a");
-          
-          categoryCard.className = "desktop-category-card";
-          categoryCard.href =
-            "ca.html?type=" + encodeURIComponent(slug);
-          
-          categoryCard.setAttribute(
-            "aria-label",
-            categoryInfo.title
-          );
-          
-          const image = document.createElement("img");
-          image.src = categoryInfo.icon;
-          image.alt = "";
-          image.loading = "lazy";
-          
-          const label = document.createElement("span");
-          label.textContent = categoryInfo.title;
-          
-          categoryCard.append(image, label);
-          
-          return {
-            card: categoryCard,
-            position: insertPositions[index]
-          };
-        }
-      );
-      
-      // Positions ko preserve karne ke liye reverse order mein insert karo
-      insertions
-        .sort((a, b) => b.position - a.position)
-        .forEach(({ card, position }) => {
-          const children = container.children;
-          
-          if (position < children.length) {
-            container.insertBefore(card, children[position]);
-          } else {
-            container.appendChild(card);
-          }
-        });
-      
-      }).catch(err => console.error("Category loading error:", err));
-      })();
+         
+/* Dynamic related category cards — desktop only */
+
+// Current page ke games se related categories count karo
+const categoryCounts = {};
+
+allGames.forEach(game => {
+  const gameCategories = Array.isArray(game.category)
+    ? game.category
+    : [game.category];
+
+  gameCategories.forEach(slug => {
+    if (
+      slug &&
+      slug !== category &&
+      categoryData[slug] &&
+      categoryData[slug].title &&
+      categoryData[slug].icon
+    ) {
+      categoryCounts[slug] = (categoryCounts[slug] || 0) + 1;
+    }
+  });
+});
+
+// Sabse zyada matching games wali categories pehle
+const rankedSlugs = Object.keys(categoryCounts).sort(
+  (a, b) => categoryCounts[b] - categoryCounts[a]
+);
+
+// Agar 4 related categories nahi milti hain,
+// to baaki categories se jagah poori karo
+const fallbackSlugs = Object.keys(categoryData).filter(slug =>
+  slug !== category &&
+  !rankedSlugs.includes(slug) &&
+  categoryData[slug] &&
+  categoryData[slug].title &&
+  categoryData[slug].icon
+);
+
+const suggestionSlugs = [
+  ...rankedSlugs,
+  ...fallbackSlugs
+].slice(0, 6);
+
+// Existing layout ki positions same rakho
+const insertPositions = [11, 12, 13, 13];
+
+const insertions = suggestionSlugs.map((slug, index) => {
+  const categoryInfo = categoryData[slug];
+
+  const categoryCard = document.createElement("a");
+  categoryCard.className = "desktop-category-card";
+  categoryCard.href = "ca.html?type=" + encodeURIComponent(slug);
+  categoryCard.setAttribute("aria-label", categoryInfo.title);
+
+  const image = document.createElement("img");
+  image.src = categoryInfo.icon;
+  image.alt = "";
+  image.loading = "lazy";
+
+  const label = document.createElement("span");
+  label.textContent = categoryInfo.title;
+
+  categoryCard.append(image, label);
+
+  return {
+    card: categoryCard,
+    position: insertPositions[index]
+  };
+});
+
+// Reverse order mein insert karo taaki positions shift na hon
+insertions
+  .sort((a, b) => b.position - a.position)
+  .forEach(({ card, position }) => {
+    const children = container.children;
+
+    if (position < children.length) {
+      container.insertBefore(card, children[position]);
+    } else {
+      container.appendChild(card);
+    }
+  });
+    }).catch(err => console.error("Category loading error:", err));
+  })();
   </script>
 
   <script>
